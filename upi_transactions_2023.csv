@@ -1,0 +1,1205 @@
+transaction_id,transaction_date,category,transaction_type,amount,balance,reference_no,merchant_name,status
+1,2023-01-01,Entertainment,debit,583.28,59416.72,314110825589,Netflix India,success
+2,2023-01-01,Shopping,debit,1900.19,57516.53,363037948257,Local Apparel Store,success
+3,2023-01-01,Travel,debit,971.23,56545.3,319035685353,IRCTC Railways,success
+4,2023-01-01,Peer-to-Peer,credit,2602.6,59147.9,336796618792,Salary Account,success
+5,2023-01-01,Peer-to-Peer,credit,3629.11,62777.01,378174220419,Salary Account,success
+6,2023-01-01,Bills & Utilities,debit,897.29,61879.72,380793728875,Airtel Prepaid,success
+7,2023-01-02,Food & Dining,debit,438.78,61440.94,384953238816,Zomato,success
+8,2023-01-02,Food & Dining,debit,207.92,61233.02,314737699232,KFC Cafe,success
+9,2023-01-02,Bills & Utilities,debit,435.28,60797.74,362569589469,Airtel Prepaid,success
+10,2023-01-02,Peer-to-Peer,credit,54167.84,114965.58,323386373518,Transfer Received,success
+11,2023-01-03,Shopping,debit,3433.46,111532.12,322531742516,Flipkart,success
+12,2023-01-03,Shopping,debit,5955.96,105576.16,392243704583,Amazon India,success
+13,2023-01-03,Entertainment,debit,119.0,105457.16,392755039619,Spotify Premium,success
+14,2023-01-03,Groceries,debit,111.48,105345.68,318599877782,Local Kirana Store,success
+15,2023-01-04,Peer-to-Peer,debit,1213.63,104132.05,392800719436,Splitwise Settlement,success
+16,2023-01-04,Travel,debit,8573.98,104132.05,379752620481,MakeMyTrip,pending
+17,2023-01-04,Travel,debit,644.77,103487.28,357237355713,Ola Cabs,success
+18,2023-01-05,Peer-to-Peer,debit,3178.65,103487.28,377793497691,Transfer to Friend,failed
+19,2023-01-06,Entertainment,debit,428.09,103059.19,364929349295,Netflix India,success
+20,2023-01-07,Peer-to-Peer,credit,3306.55,106365.74,322843626036,Salary Account,success
+21,2023-01-07,Shopping,debit,2856.67,103509.07,395627994835,Local Apparel Store,success
+22,2023-01-07,Peer-to-Peer,debit,9134.6,94374.47,361927794145,Self Transfer,success
+23,2023-01-07,Groceries,debit,865.38,93509.09,315685295260,Blinkit Grocery,success
+24,2023-01-08,Bills & Utilities,debit,315.95,93193.14,341539244571,Airtel Prepaid,success
+25,2023-01-08,Groceries,debit,1752.17,91440.97,384708005021,BigBasket,success
+26,2023-01-08,Entertainment,debit,119.0,91321.97,357073838115,Spotify Premium,success
+27,2023-01-08,Food & Dining,debit,237.61,91084.36,390589067933,Zomato,success
+28,2023-01-09,Shopping,debit,2066.99,89017.37,332455640583,Flipkart,success
+29,2023-01-10,Travel,debit,357.41,88659.96,367599335951,IRCTC Railways,success
+30,2023-01-11,Entertainment,debit,465.68,88194.28,334931775419,Netflix India,success
+31,2023-01-12,Travel,debit,886.94,87307.34,386112120365,IRCTC Railways,success
+32,2023-01-12,Peer-to-Peer,debit,2666.18,84641.16,311271662740,Self Transfer,success
+33,2023-01-12,Travel,debit,1442.68,84641.16,359150371549,IRCTC Railways,pending
+34,2023-01-13,Entertainment,debit,730.86,83910.3,377524012856,BookMyShow,success
+35,2023-01-13,Peer-to-Peer,credit,1199.07,85109.37,314619834936,Salary Account,success
+36,2023-01-13,Peer-to-Peer,credit,4857.66,89967.03,354432163137,Cashback Partner,success
+37,2023-01-13,Peer-to-Peer,credit,2895.02,92862.05,330252422453,Cashback Partner,success
+38,2023-01-13,Peer-to-Peer,credit,4926.94,97788.99,313908569085,Transfer Received,success
+39,2023-01-14,Travel,debit,884.5,96904.49,335853817862,IRCTC Railways,success
+40,2023-01-14,Travel,debit,4179.86,92724.63,354977550156,MakeMyTrip,success
+41,2023-01-14,Peer-to-Peer,credit,52643.35,145367.98,381460414126,Salary Account,success
+42,2023-01-15,Peer-to-Peer,credit,1014.0,146381.98,327041476308,Refund Coordinator,success
+43,2023-01-15,Peer-to-Peer,credit,3362.81,149744.79,391963111217,Transfer Received,success
+44,2023-01-16,Peer-to-Peer,credit,3215.0,152959.79,380277173929,Transfer Received,success
+45,2023-01-16,Peer-to-Peer,credit,76.9,153036.69,397978825134,Salary Account,success
+46,2023-01-16,Travel,debit,507.87,152528.82,314877376574,Ola Cabs,success
+47,2023-01-16,Travel,debit,681.98,151846.84,331028706780,Uber India,success
+48,2023-01-17,Entertainment,debit,1096.2,150750.64,351433358697,BookMyShow,success
+49,2023-01-17,Peer-to-Peer,credit,978.35,151728.99,334617674236,Cashback Partner,success
+50,2023-01-17,Bills & Utilities,debit,575.07,151153.92,325825862173,Airtel Prepaid,success
+51,2023-01-17,Peer-to-Peer,credit,110.55,151264.47,386368110321,Salary Account,success
+52,2023-01-17,Travel,debit,1000.21,150264.26,323766188477,IRCTC Railways,success
+53,2023-01-18,Peer-to-Peer,credit,184.05,150448.31,348666032701,Cashback Partner,success
+54,2023-01-18,Bills & Utilities,debit,552.79,149895.52,358626210090,Airtel Prepaid,success
+55,2023-01-18,Groceries,debit,213.55,149681.97,371086858782,Local Kirana Store,success
+56,2023-01-18,Peer-to-Peer,debit,7974.67,141707.3,316327929381,Family Support,success
+57,2023-01-19,Shopping,debit,393.88,141707.3,368213584809,Amazon India,failed
+58,2023-01-20,Peer-to-Peer,credit,538.93,142246.23,310950093843,Cashback Partner,success
+59,2023-01-20,Entertainment,debit,585.14,141661.09,379976801736,Netflix India,success
+60,2023-01-20,Peer-to-Peer,debit,7042.74,134618.35,339800194303,Family Support,success
+61,2023-01-20,Food & Dining,debit,158.61,134459.74,386234485206,Swiggy,success
+62,2023-01-20,Peer-to-Peer,credit,1661.47,134459.74,375229782593,Transfer Received,failed
+63,2023-01-20,Shopping,debit,2066.02,132393.72,389173526819,Flipkart,success
+64,2023-01-21,Entertainment,debit,404.59,131989.13,351508756372,Netflix India,success
+65,2023-01-21,Shopping,debit,4079.45,127909.68,316068754106,Flipkart,success
+66,2023-01-22,Bills & Utilities,debit,608.24,127301.44,357960593663,Tata Play DTH,success
+67,2023-01-22,Food & Dining,debit,378.54,126922.9,321605311874,Starbucks,success
+68,2023-01-22,Bills & Utilities,debit,642.03,126280.87,367013387004,Tata Play DTH,success
+69,2023-01-22,Travel,debit,125.37,126155.5,329272944946,Uber India,success
+70,2023-01-23,Peer-to-Peer,debit,2375.52,123779.98,369627661421,Family Support,success
+71,2023-01-23,Peer-to-Peer,debit,133.46,123646.52,373230279657,Transfer to Friend,success
+72,2023-01-23,Food & Dining,debit,427.95,123218.57,370258766474,Zomato,success
+73,2023-01-23,Peer-to-Peer,credit,1859.55,125078.12,381690874706,Salary Account,success
+74,2023-01-24,Groceries,debit,1028.17,124049.95,364400447600,Zepto Instant,success
+75,2023-01-25,Groceries,debit,396.13,123653.82,332984120179,Zepto Instant,success
+76,2023-01-25,Peer-to-Peer,debit,3233.52,123653.82,393693889890,Transfer to Friend,failed
+77,2023-01-25,Peer-to-Peer,credit,4377.62,128031.44,374225136124,Refund Coordinator,success
+78,2023-01-26,Shopping,debit,3089.62,124941.82,341078982271,Flipkart,success
+79,2023-01-26,Entertainment,debit,937.93,124941.82,360921210890,BookMyShow,pending
+80,2023-01-27,Bills & Utilities,debit,3959.85,120981.97,360071846504,BESCOM Electricity,success
+81,2023-01-27,Peer-to-Peer,debit,4642.5,116339.47,312334438210,Transfer to Friend,success
+82,2023-01-27,Groceries,debit,1895.39,114444.08,324512093346,BigBasket,success
+83,2023-01-27,Food & Dining,debit,392.86,114051.22,384415765480,KFC Cafe,success
+84,2023-01-28,Bills & Utilities,debit,828.67,113222.55,388895436763,Jio Fiber,success
+85,2023-01-28,Peer-to-Peer,credit,37106.55,150329.1,357482504316,Cashback Partner,success
+86,2023-01-28,Peer-to-Peer,credit,4192.99,154522.09,366983713264,Refund Coordinator,success
+87,2023-01-29,Entertainment,debit,223.08,154299.01,395845705660,Netflix India,success
+88,2023-01-30,Groceries,debit,343.42,153955.59,315275166103,Local Kirana Store,success
+89,2023-01-30,Peer-to-Peer,credit,4713.18,158668.77,315325390673,Cashback Partner,success
+90,2023-01-31,Food & Dining,debit,180.33,158488.44,345757015260,Local Restaurant,success
+91,2023-01-31,Travel,debit,11966.86,146521.58,377526576172,MakeMyTrip,success
+92,2023-01-31,Food & Dining,debit,245.78,146521.58,319230966862,Starbucks,pending
+93,2023-01-31,Bills & Utilities,debit,434.11,146087.47,321300821615,Airtel Prepaid,success
+94,2023-01-31,Peer-to-Peer,debit,4955.54,141131.93,383653979387,Transfer to Friend,success
+95,2023-02-01,Bills & Utilities,debit,839.02,140292.91,336699700830,Jio Fiber,success
+96,2023-02-01,Shopping,debit,1495.38,138797.53,380876610877,Local Apparel Store,success
+97,2023-02-02,Travel,debit,1370.85,137426.68,350769281652,IRCTC Railways,success
+98,2023-02-02,Groceries,debit,863.91,136562.77,352238510165,Blinkit Grocery,success
+99,2023-02-02,Peer-to-Peer,credit,1191.46,137754.23,312483706499,Refund Coordinator,success
+100,2023-02-04,Food & Dining,debit,260.38,137493.85,328935390443,KFC Cafe,success
+101,2023-02-04,Entertainment,debit,119.0,137374.85,328466937115,Spotify Premium,success
+102,2023-02-05,Food & Dining,debit,516.64,136858.21,326760443898,Zomato,success
+103,2023-02-05,Food & Dining,debit,323.23,136534.98,378155789731,Local Restaurant,success
+104,2023-02-05,Peer-to-Peer,credit,3170.84,139705.82,361855222355,Transfer Received,success
+105,2023-02-05,Food & Dining,debit,554.86,139150.96,319375420111,Zomato,success
+106,2023-02-06,Entertainment,debit,875.59,138275.37,339599975542,BookMyShow,success
+107,2023-02-06,Peer-to-Peer,debit,1837.52,136437.85,325442893644,Transfer to Friend,success
+108,2023-02-07,Entertainment,debit,1292.26,135145.59,372636575469,BookMyShow,success
+109,2023-02-07,Bills & Utilities,debit,4163.38,135145.59,388749821361,BESCOM Electricity,failed
+110,2023-02-08,Shopping,debit,4673.53,130472.06,376238087971,Flipkart,success
+111,2023-02-08,Peer-to-Peer,credit,4310.85,130472.06,397666520488,Transfer Received,pending
+112,2023-02-08,Entertainment,debit,119.0,130353.06,339667551258,Spotify Premium,success
+113,2023-02-09,Entertainment,debit,119.0,130234.06,358023679140,Spotify Premium,success
+114,2023-02-09,Peer-to-Peer,debit,2511.94,130234.06,344089197997,Transfer to Friend,failed
+115,2023-02-09,Entertainment,debit,119.0,130115.06,391902328884,Spotify Premium,success
+116,2023-02-09,Peer-to-Peer,credit,4212.88,134327.94,324897315374,Cashback Partner,success
+117,2023-02-09,Food & Dining,debit,596.24,133731.7,335423442957,Zomato,success
+118,2023-02-10,Shopping,debit,1931.43,131800.27,367960656363,Local Apparel Store,success
+119,2023-02-10,Peer-to-Peer,credit,874.96,131800.27,312567357993,Salary Account,pending
+120,2023-02-11,Travel,debit,488.75,131311.52,313353409328,Uber India,success
+121,2023-02-11,Bills & Utilities,debit,743.05,130568.47,387792412280,Jio Fiber,success
+122,2023-02-11,Entertainment,debit,119.0,130449.47,386996361792,Spotify Premium,success
+123,2023-02-12,Shopping,debit,425.81,130023.66,351151402007,Amazon India,success
+124,2023-02-12,Peer-to-Peer,credit,3996.17,134019.83,364282719693,Transfer Received,success
+125,2023-02-12,Groceries,debit,2915.3,131104.53,349589770830,BigBasket,success
+126,2023-02-12,Peer-to-Peer,credit,1540.31,132644.84,380568703415,Refund Coordinator,success
+127,2023-02-12,Peer-to-Peer,credit,1536.37,134181.21,372341072348,Cashback Partner,success
+128,2023-02-13,Entertainment,debit,119.0,134062.21,312531408085,Spotify Premium,success
+129,2023-02-13,Shopping,debit,3549.06,130513.15,360477820197,Amazon India,success
+130,2023-02-14,Peer-to-Peer,credit,1149.05,131662.2,341979967777,Refund Coordinator,success
+131,2023-02-14,Groceries,debit,792.5,130869.7,317875847904,Zepto Instant,success
+132,2023-02-14,Shopping,debit,1491.37,129378.33,327820488397,Myntra,success
+133,2023-02-14,Peer-to-Peer,credit,1850.63,131228.96,362877524245,Refund Coordinator,success
+134,2023-02-14,Food & Dining,debit,164.54,131064.42,380917548748,KFC Cafe,success
+135,2023-02-14,Bills & Utilities,debit,3277.59,127786.83,391503523082,BESCOM Electricity,success
+136,2023-02-14,Peer-to-Peer,credit,54502.16,182288.99,370198681111,Refund Coordinator,success
+137,2023-02-15,Bills & Utilities,debit,447.87,182288.99,315063825074,Jio Fiber,failed
+138,2023-02-15,Food & Dining,debit,458.6,181830.39,372057221611,Swiggy,success
+139,2023-02-15,Peer-to-Peer,credit,3680.83,185511.22,339713885814,Refund Coordinator,success
+140,2023-02-15,Peer-to-Peer,credit,288.81,185800.03,361836628929,Salary Account,success
+141,2023-02-15,Peer-to-Peer,debit,2064.68,183735.35,363373737765,Transfer to Friend,success
+142,2023-02-15,Travel,debit,1655.67,182079.68,385905810749,IRCTC Railways,success
+143,2023-02-16,Groceries,debit,2370.55,179709.13,326941481439,BigBasket,success
+144,2023-02-16,Groceries,debit,851.8,178857.33,314073464338,Zepto Instant,success
+145,2023-02-17,Peer-to-Peer,credit,3214.87,182072.2,342064506929,Salary Account,success
+146,2023-02-17,Food & Dining,debit,256.73,181815.47,335354336719,Starbucks,success
+147,2023-02-17,Bills & Utilities,debit,597.07,181218.4,335790045018,Jio Fiber,success
+148,2023-02-18,Groceries,debit,276.39,181218.4,356286673496,Local Kirana Store,pending
+149,2023-02-18,Bills & Utilities,debit,917.3,180301.1,355455830675,Jio Fiber,success
+150,2023-02-19,Peer-to-Peer,credit,1718.2,182019.3,372782171073,Transfer Received,success
+151,2023-02-19,Shopping,debit,5646.07,176373.23,356208079391,Amazon India,success
+152,2023-02-19,Peer-to-Peer,credit,4328.58,180701.81,333909535378,Salary Account,success
+153,2023-02-19,Entertainment,debit,640.14,180061.67,393718684936,Netflix India,success
+154,2023-02-19,Peer-to-Peer,debit,72.95,179988.72,373239839808,Transfer to Friend,success
+155,2023-02-20,Peer-to-Peer,credit,1036.66,181025.38,336678960463,Refund Coordinator,success
+156,2023-02-20,Peer-to-Peer,credit,2351.33,183376.71,351926431922,Salary Account,success
+157,2023-02-21,Travel,debit,669.29,182707.42,355164517284,Uber India,success
+158,2023-02-21,Food & Dining,debit,210.6,182496.82,350107832504,KFC Cafe,success
+159,2023-02-22,Peer-to-Peer,debit,4097.22,178399.6,318281281048,Self Transfer,success
+160,2023-02-23,Groceries,debit,917.08,177482.52,380917170231,BigBasket,success
+161,2023-02-23,Peer-to-Peer,credit,2795.56,180278.08,313911468919,Salary Account,success
+162,2023-02-23,Peer-to-Peer,credit,1888.3,182166.38,359299386139,Cashback Partner,success
+163,2023-02-23,Peer-to-Peer,debit,3433.59,178732.79,311577823830,Transfer to Friend,success
+164,2023-02-25,Peer-to-Peer,credit,4359.03,178732.79,376376875082,Salary Account,failed
+165,2023-02-25,Peer-to-Peer,credit,4466.3,183199.09,336703891811,Salary Account,success
+166,2023-02-25,Peer-to-Peer,credit,854.03,184053.12,325585187774,Cashback Partner,success
+167,2023-02-25,Peer-to-Peer,debit,3787.25,180265.87,317634014309,Self Transfer,success
+168,2023-02-26,Groceries,debit,789.33,180265.87,352473112862,Zepto Instant,failed
+169,2023-02-26,Shopping,debit,2391.88,177873.99,335431968825,Local Apparel Store,success
+170,2023-02-26,Shopping,debit,2377.32,175496.67,323057996419,Local Apparel Store,success
+171,2023-02-26,Bills & Utilities,debit,973.36,174523.31,371055754679,Jio Fiber,success
+172,2023-02-27,Travel,debit,217.02,174306.29,363268220494,IRCTC Railways,success
+173,2023-02-27,Bills & Utilities,debit,1788.04,172518.25,354807624849,BESCOM Electricity,success
+174,2023-02-27,Peer-to-Peer,credit,832.57,173350.82,369501414738,Salary Account,success
+175,2023-02-27,Peer-to-Peer,credit,2995.11,176345.93,369738906028,Transfer Received,success
+176,2023-02-28,Groceries,debit,359.69,175986.24,346519865579,Local Kirana Store,success
+177,2023-02-28,Peer-to-Peer,credit,61066.79,237053.03,399299067544,Salary Account,success
+178,2023-02-28,Groceries,debit,1297.0,235756.03,311872836709,Blinkit Grocery,success
+179,2023-02-28,Food & Dining,debit,121.8,235634.23,354464773556,Swiggy,success
+180,2023-02-28,Peer-to-Peer,credit,4630.23,240264.46,322558062587,Salary Account,success
+181,2023-02-28,Travel,debit,11781.79,228482.67,337407048133,MakeMyTrip,success
+182,2023-02-28,Entertainment,debit,370.24,228112.43,355481198767,Netflix India,success
+183,2023-03-01,Peer-to-Peer,credit,1841.1,229953.53,367152321643,Transfer Received,success
+184,2023-03-01,Groceries,debit,408.82,229544.71,374525428525,Zepto Instant,success
+185,2023-03-01,Food & Dining,debit,219.14,229325.57,331959286067,Local Restaurant,success
+186,2023-03-01,Peer-to-Peer,credit,4122.42,233447.99,341201898172,Cashback Partner,success
+187,2023-03-02,Bills & Utilities,debit,2095.48,231352.51,381983381515,BESCOM Electricity,success
+188,2023-03-02,Entertainment,debit,333.35,231019.16,395780508503,Netflix India,success
+189,2023-03-02,Food & Dining,debit,190.89,230828.27,399561964002,KFC Cafe,success
+190,2023-03-02,Peer-to-Peer,debit,7591.93,223236.34,347514872610,Self Transfer,success
+191,2023-03-02,Groceries,debit,514.39,222721.95,362854144608,Blinkit Grocery,success
+192,2023-03-02,Bills & Utilities,debit,165.39,222556.56,319647857319,Airtel Prepaid,success
+193,2023-03-03,Travel,debit,287.67,222268.89,393202840757,Uber India,success
+194,2023-03-03,Peer-to-Peer,credit,943.68,223212.57,376684412174,Refund Coordinator,success
+195,2023-03-03,Travel,debit,715.18,222497.39,328892510922,Uber India,success
+196,2023-03-03,Peer-to-Peer,credit,2145.81,224643.2,325038064782,Refund Coordinator,success
+197,2023-03-03,Groceries,debit,2512.0,222131.2,331615771476,BigBasket,success
+198,2023-03-04,Shopping,debit,1259.66,220871.54,345264004665,Amazon India,success
+199,2023-03-04,Food & Dining,debit,113.39,220758.15,381344601783,Local Restaurant,success
+200,2023-03-04,Peer-to-Peer,credit,3679.99,220758.15,333617810274,Salary Account,pending
+201,2023-03-05,Groceries,debit,71.46,220686.69,335706618527,Local Kirana Store,success
+202,2023-03-05,Entertainment,debit,119.0,220567.69,331223620437,Spotify Premium,success
+203,2023-03-05,Entertainment,debit,119.0,220448.69,312433557458,Spotify Premium,success
+204,2023-03-05,Shopping,debit,899.73,219548.96,387960642468,Amazon India,success
+205,2023-03-05,Travel,debit,1685.67,217863.29,348573332999,IRCTC Railways,success
+206,2023-03-06,Food & Dining,debit,191.45,217671.84,312392421891,KFC Cafe,success
+207,2023-03-06,Shopping,debit,3193.05,217671.84,370527380558,Amazon India,failed
+208,2023-03-07,Peer-to-Peer,debit,4171.93,213499.91,340107892363,Transfer to Friend,success
+209,2023-03-07,Peer-to-Peer,credit,4321.72,213499.91,320034468739,Cashback Partner,pending
+210,2023-03-07,Entertainment,debit,534.31,212965.6,374255228999,Netflix India,success
+211,2023-03-08,Bills & Utilities,debit,623.58,212342.02,376328697384,Jio Fiber,success
+212,2023-03-08,Peer-to-Peer,debit,4904.49,212342.02,327545469174,Transfer to Friend,failed
+213,2023-03-08,Peer-to-Peer,credit,4847.67,217189.69,344935629679,Cashback Partner,success
+214,2023-03-08,Travel,debit,694.9,216494.79,338835543972,Ola Cabs,success
+215,2023-03-08,Peer-to-Peer,credit,4070.96,220565.75,378602961673,Transfer Received,success
+216,2023-03-08,Shopping,debit,725.8,219839.95,319046403943,Local Apparel Store,success
+217,2023-03-09,Bills & Utilities,debit,693.04,219146.91,387626551395,Tata Play DTH,success
+218,2023-03-10,Groceries,debit,837.7,218309.21,387288553167,Blinkit Grocery,success
+219,2023-03-11,Peer-to-Peer,credit,2949.65,221258.86,323306576606,Transfer Received,success
+220,2023-03-11,Entertainment,debit,119.0,221139.86,394945079168,Spotify Premium,success
+221,2023-03-12,Food & Dining,debit,573.37,220566.49,320445274638,Zomato,success
+222,2023-03-12,Entertainment,debit,1338.96,219227.53,333279755279,BookMyShow,success
+223,2023-03-13,Peer-to-Peer,credit,2207.38,221434.91,353119990429,Transfer Received,success
+224,2023-03-13,Peer-to-Peer,credit,1093.13,222528.04,317585422814,Cashback Partner,success
+225,2023-03-13,Bills & Utilities,debit,718.77,221809.27,352279338028,Jio Fiber,success
+226,2023-03-13,Bills & Utilities,debit,2055.38,219753.89,386404305535,BESCOM Electricity,success
+227,2023-03-14,Entertainment,debit,306.41,219447.48,395915840855,Netflix India,success
+228,2023-03-14,Travel,debit,163.26,219284.22,382945523932,Ola Cabs,success
+229,2023-03-16,Groceries,debit,1474.76,217809.46,327716211153,Blinkit Grocery,success
+230,2023-03-16,Food & Dining,debit,373.61,217435.85,341926545378,Starbucks,success
+231,2023-03-17,Shopping,debit,2318.68,215117.17,342469429802,Local Apparel Store,success
+232,2023-03-17,Peer-to-Peer,credit,504.59,215621.76,327363624526,Cashback Partner,success
+233,2023-03-17,Groceries,debit,622.64,214999.12,319022685333,BigBasket,success
+234,2023-03-19,Travel,debit,350.6,214648.52,372045945428,Ola Cabs,success
+235,2023-03-19,Bills & Utilities,debit,759.04,213889.48,360177960531,Jio Fiber,success
+236,2023-03-19,Shopping,debit,1823.38,212066.1,399018383105,Amazon India,success
+237,2023-03-20,Food & Dining,debit,343.66,211722.44,374822662498,KFC Cafe,success
+238,2023-03-20,Peer-to-Peer,credit,2535.96,214258.4,358352020295,Refund Coordinator,success
+239,2023-03-20,Peer-to-Peer,credit,3798.32,218056.72,374208637534,Refund Coordinator,success
+240,2023-03-20,Food & Dining,debit,448.96,217607.76,350120641128,Starbucks,success
+241,2023-03-21,Food & Dining,debit,208.21,217399.55,342998463200,KFC Cafe,success
+242,2023-03-21,Groceries,debit,262.36,217137.19,324609718218,Local Kirana Store,success
+243,2023-03-21,Food & Dining,debit,221.21,216915.98,347215157131,KFC Cafe,success
+244,2023-03-21,Travel,debit,180.05,216735.93,393270820898,IRCTC Railways,success
+245,2023-03-21,Peer-to-Peer,debit,188.52,216547.41,311810873301,Splitwise Settlement,success
+246,2023-03-21,Peer-to-Peer,credit,1702.72,218250.13,399002338359,Cashback Partner,success
+247,2023-03-21,Shopping,debit,4590.35,213659.78,318927012301,Flipkart,success
+248,2023-03-22,Peer-to-Peer,credit,1220.41,214880.19,357402957153,Transfer Received,success
+249,2023-03-22,Shopping,debit,2509.76,212370.43,397107406126,Myntra,success
+250,2023-03-22,Bills & Utilities,debit,640.05,211730.38,336071750435,Tata Play DTH,success
+251,2023-03-22,Entertainment,debit,1257.73,210472.65,366226431780,BookMyShow,success
+252,2023-03-23,Bills & Utilities,debit,288.3,210184.35,319888604848,Tata Play DTH,success
+253,2023-03-23,Peer-to-Peer,credit,307.33,210491.68,365394244032,Cashback Partner,success
+254,2023-03-23,Food & Dining,debit,370.92,210491.68,318152023291,Starbucks,failed
+255,2023-03-23,Peer-to-Peer,credit,4019.57,210491.68,388931071889,Salary Account,pending
+256,2023-03-24,Entertainment,debit,119.0,210372.68,328091178424,Spotify Premium,success
+257,2023-03-24,Shopping,debit,1410.12,208962.56,319014980960,Myntra,success
+258,2023-03-24,Food & Dining,debit,261.27,208701.29,328183532810,Swiggy,success
+259,2023-03-25,Peer-to-Peer,debit,266.03,208435.26,357328542725,Splitwise Settlement,success
+260,2023-03-25,Entertainment,debit,1381.85,207053.41,352138666353,BookMyShow,success
+261,2023-03-26,Peer-to-Peer,credit,2416.91,209470.32,347656669992,Cashback Partner,success
+262,2023-03-26,Peer-to-Peer,credit,68631.06,278101.38,370537509081,Transfer Received,success
+263,2023-03-26,Bills & Utilities,debit,500.65,277600.73,359284429169,Tata Play DTH,success
+264,2023-03-27,Peer-to-Peer,debit,3518.11,274082.62,325932721635,Transfer to Friend,success
+265,2023-03-27,Groceries,debit,1343.35,272739.27,373463454013,BigBasket,success
+266,2023-03-28,Bills & Utilities,debit,329.32,272409.95,316858474316,Airtel Prepaid,success
+267,2023-03-28,Entertainment,debit,312.75,272097.2,329727276537,BookMyShow,success
+268,2023-03-29,Travel,debit,812.19,271285.01,369412336418,Uber India,success
+269,2023-03-29,Peer-to-Peer,credit,592.97,271877.98,357860592913,Salary Account,success
+270,2023-03-29,Peer-to-Peer,debit,2848.94,269029.04,387360234519,Self Transfer,success
+271,2023-03-29,Peer-to-Peer,credit,1030.59,270059.63,353377575429,Cashback Partner,success
+272,2023-03-31,Travel,debit,370.52,269689.11,392805007597,Ola Cabs,success
+273,2023-03-31,Entertainment,debit,602.03,269087.08,329082812688,Netflix India,success
+274,2023-04-01,Groceries,debit,377.6,268709.48,349140751967,Local Kirana Store,success
+275,2023-04-01,Peer-to-Peer,credit,3107.59,271817.07,349589724683,Cashback Partner,success
+276,2023-04-02,Peer-to-Peer,credit,2288.62,274105.69,359701628015,Salary Account,success
+277,2023-04-02,Food & Dining,debit,178.33,274105.69,370218858987,KFC Cafe,pending
+278,2023-04-02,Peer-to-Peer,credit,3982.45,278088.14,315955575622,Transfer Received,success
+279,2023-04-02,Bills & Utilities,debit,600.89,277487.25,347676470496,Airtel Prepaid,success
+280,2023-04-04,Peer-to-Peer,credit,4663.19,282150.44,310541936766,Cashback Partner,success
+281,2023-04-04,Peer-to-Peer,debit,3215.6,278934.84,336579512325,Family Support,success
+282,2023-04-04,Entertainment,debit,598.69,278336.15,329068657690,Netflix India,success
+283,2023-04-04,Groceries,debit,1480.68,276855.47,359126905057,Blinkit Grocery,success
+284,2023-04-05,Bills & Utilities,debit,673.3,276182.17,337782778253,Tata Play DTH,success
+285,2023-04-05,Shopping,debit,2316.69,273865.48,372234777851,Local Apparel Store,success
+286,2023-04-05,Peer-to-Peer,credit,3029.65,276895.13,381249301723,Refund Coordinator,success
+287,2023-04-05,Peer-to-Peer,credit,3898.72,280793.85,376954189828,Refund Coordinator,success
+288,2023-04-07,Peer-to-Peer,debit,190.18,280603.67,331530297384,Splitwise Settlement,success
+289,2023-04-08,Travel,debit,6956.34,273647.33,370809214392,MakeMyTrip,success
+290,2023-04-08,Travel,debit,425.47,273221.86,367371084324,Ola Cabs,success
+291,2023-04-09,Peer-to-Peer,credit,4870.83,278092.69,383187415746,Cashback Partner,success
+292,2023-04-09,Food & Dining,debit,244.19,277848.5,322663856683,Swiggy,success
+293,2023-04-09,Bills & Utilities,debit,837.77,277010.73,383255544587,Jio Fiber,success
+294,2023-04-09,Peer-to-Peer,debit,12360.07,264650.66,375090505602,Family Support,success
+295,2023-04-09,Bills & Utilities,debit,718.33,263932.33,355315833452,Jio Fiber,success
+296,2023-04-09,Groceries,debit,1704.03,262228.3,391301903370,BigBasket,success
+297,2023-04-10,Bills & Utilities,debit,3065.23,259163.07,354615423476,BESCOM Electricity,success
+298,2023-04-10,Peer-to-Peer,credit,1844.31,261007.38,313455108935,Transfer Received,success
+299,2023-04-10,Travel,debit,9935.06,251072.32,353362219641,MakeMyTrip,success
+300,2023-04-11,Shopping,debit,3146.42,247925.9,371098239679,Myntra,success
+301,2023-04-12,Peer-to-Peer,credit,3208.78,251134.68,319758683989,Cashback Partner,success
+302,2023-04-12,Travel,debit,457.2,250677.48,323832546426,Uber India,success
+303,2023-04-12,Entertainment,debit,536.67,250140.81,346007848914,Netflix India,success
+304,2023-04-12,Groceries,debit,2905.62,247235.19,343046359164,BigBasket,success
+305,2023-04-13,Peer-to-Peer,debit,1026.62,246208.57,347920311621,Splitwise Settlement,success
+306,2023-04-13,Entertainment,debit,1083.01,245125.56,340744009261,BookMyShow,success
+307,2023-04-14,Entertainment,debit,656.45,244469.11,373475591654,BookMyShow,success
+308,2023-04-14,Bills & Utilities,debit,520.97,243948.14,388475801710,Tata Play DTH,success
+309,2023-04-14,Bills & Utilities,debit,537.25,243410.89,377737172499,Airtel Prepaid,success
+310,2023-04-14,Peer-to-Peer,debit,3281.5,243410.89,393951204667,Transfer to Friend,failed
+311,2023-04-15,Peer-to-Peer,debit,3890.54,239520.35,379993365650,Transfer to Friend,success
+312,2023-04-15,Food & Dining,debit,3800.0,510146.62,329137686274,Starbucks,success
+313,2023-04-16,Peer-to-Peer,credit,4408.43,243928.78,333748320223,Cashback Partner,success
+314,2023-04-16,Food & Dining,debit,594.86,243333.92,326054306325,Zomato,success
+315,2023-04-16,Travel,debit,1498.5,241835.42,315395716642,IRCTC Railways,success
+316,2023-04-16,Food & Dining,debit,62.48,241772.94,343433691821,Local Restaurant,success
+317,2023-04-16,Peer-to-Peer,credit,31339.6,273112.54,391046178223,Refund Coordinator,success
+318,2023-04-16,Travel,debit,122.3,272990.24,381713603130,Uber India,success
+319,2023-04-16,Peer-to-Peer,debit,53.14,272990.24,353021144970,Splitwise Settlement,pending
+320,2023-04-17,Travel,debit,747.61,272242.63,335603967131,Ola Cabs,success
+321,2023-04-17,Shopping,debit,4896.8,267345.83,320100529790,Amazon India,success
+322,2023-04-17,Shopping,debit,1367.77,265978.06,381202452071,Local Apparel Store,success
+323,2023-04-17,Peer-to-Peer,credit,4155.31,270133.37,333084529460,Cashback Partner,success
+324,2023-04-18,Peer-to-Peer,credit,696.59,270829.96,370664090834,Refund Coordinator,success
+325,2023-04-18,Peer-to-Peer,credit,4393.23,275223.19,388738176579,Salary Account,success
+326,2023-04-18,Peer-to-Peer,credit,3734.12,278957.31,399070561696,Salary Account,success
+327,2023-04-18,Peer-to-Peer,debit,4908.12,274049.19,393211031131,Family Support,success
+328,2023-04-18,Peer-to-Peer,credit,3457.16,277506.35,344308867855,Refund Coordinator,success
+329,2023-04-18,Travel,debit,1086.43,276419.92,348062702683,IRCTC Railways,success
+330,2023-04-18,Peer-to-Peer,credit,3799.3,280219.22,394871316776,Salary Account,success
+331,2023-04-19,Travel,debit,2287.63,277931.59,314658107050,MakeMyTrip,success
+332,2023-04-19,Entertainment,debit,119.0,277812.59,352089252431,Spotify Premium,success
+333,2023-04-20,Entertainment,debit,636.33,277812.59,397615472922,Netflix India,failed
+334,2023-04-20,Peer-to-Peer,credit,4893.47,282706.06,385123135955,Salary Account,success
+335,2023-04-20,Bills & Utilities,debit,579.94,282126.12,350855332132,Tata Play DTH,success
+336,2023-04-20,Groceries,debit,123.14,282002.98,341091575055,Local Kirana Store,success
+337,2023-04-21,Shopping,debit,2090.25,282002.98,387788127061,Myntra,failed
+338,2023-04-21,Travel,debit,434.81,281568.17,323542099874,Uber India,success
+339,2023-04-22,Travel,debit,8530.64,273037.53,354949369848,MakeMyTrip,success
+340,2023-04-22,Groceries,debit,2707.45,270330.08,311169447165,BigBasket,success
+341,2023-04-23,Peer-to-Peer,credit,1571.39,271901.47,368361980868,Transfer Received,success
+342,2023-04-23,Food & Dining,debit,267.75,271633.72,312151379884,Local Restaurant,success
+343,2023-04-23,Entertainment,debit,361.98,271271.74,331592473750,Netflix India,success
+344,2023-04-23,Groceries,debit,1483.25,269788.49,329543409003,Blinkit Grocery,success
+345,2023-04-23,Peer-to-Peer,debit,530.33,269258.16,365330098518,Splitwise Settlement,success
+346,2023-04-23,Peer-to-Peer,credit,1476.15,270734.31,368274287363,Cashback Partner,success
+347,2023-04-24,Peer-to-Peer,debit,2943.69,267790.62,339345423601,Family Support,success
+348,2023-04-24,Food & Dining,debit,516.76,267273.86,377231222279,Zomato,success
+349,2023-04-26,Food & Dining,debit,201.86,267072.0,363062557240,Local Restaurant,success
+350,2023-04-26,Peer-to-Peer,credit,2023.13,269095.13,352420324863,Refund Coordinator,success
+351,2023-04-26,Entertainment,debit,235.02,269095.13,332840748234,Netflix India,pending
+352,2023-04-26,Food & Dining,debit,237.99,268857.14,342035184648,Local Restaurant,success
+353,2023-04-26,Entertainment,debit,119.0,268738.14,324217728493,Spotify Premium,success
+354,2023-04-26,Travel,debit,635.81,268102.33,358016489050,Uber India,success
+355,2023-04-27,Food & Dining,debit,154.78,267947.55,332983889181,Local Restaurant,success
+356,2023-04-27,Peer-to-Peer,credit,532.86,268480.41,333823366229,Refund Coordinator,success
+357,2023-04-27,Food & Dining,debit,217.83,268262.58,363643985150,KFC Cafe,success
+358,2023-04-28,Peer-to-Peer,credit,1557.93,269820.51,355704383859,Refund Coordinator,success
+359,2023-04-28,Peer-to-Peer,credit,2298.48,272118.99,321037187429,Refund Coordinator,success
+360,2023-04-29,Peer-to-Peer,debit,467.32,271651.67,364560488428,Transfer to Friend,success
+361,2023-04-29,Shopping,debit,2366.08,271651.67,386314512324,Flipkart,pending
+362,2023-04-29,Bills & Utilities,debit,3871.09,267780.58,310198500210,BESCOM Electricity,success
+363,2023-04-30,Peer-to-Peer,debit,3070.4,264710.18,350018656237,Transfer to Friend,success
+364,2023-04-30,Shopping,debit,2742.63,261967.55,362866173505,Local Apparel Store,success
+365,2023-04-30,Entertainment,debit,119.0,261848.55,344808195354,Spotify Premium,success
+366,2023-04-30,Peer-to-Peer,credit,4150.21,265998.76,356601534324,Refund Coordinator,success
+367,2023-04-30,Peer-to-Peer,credit,3056.91,269055.67,319780121695,Refund Coordinator,success
+368,2023-04-30,Bills & Utilities,debit,221.63,268834.04,375459528669,Airtel Prepaid,success
+369,2023-04-30,Groceries,debit,1098.6,267735.44,319765165697,Blinkit Grocery,success
+370,2023-05-01,Peer-to-Peer,debit,1251.82,266483.62,332463627244,Splitwise Settlement,success
+371,2023-05-01,Groceries,debit,327.71,266483.62,355430187810,BigBasket,pending
+372,2023-05-01,Food & Dining,debit,114.89,266368.73,328042751461,Local Restaurant,success
+373,2023-05-01,Travel,debit,762.73,265606.0,322853317880,Ola Cabs,success
+374,2023-05-01,Food & Dining,debit,212.09,265393.91,323811152486,KFC Cafe,success
+375,2023-05-01,Groceries,debit,700.8,264693.11,395636237040,Zepto Instant,success
+376,2023-05-02,Peer-to-Peer,credit,4007.92,268701.03,363529600984,Salary Account,success
+377,2023-05-02,Bills & Utilities,debit,920.34,268701.03,318245242128,Airtel Prepaid,failed
+378,2023-05-03,Shopping,debit,3481.08,265219.95,378840504401,Amazon India,success
+379,2023-05-03,Food & Dining,debit,270.74,264949.21,328132676510,KFC Cafe,success
+380,2023-05-03,Bills & Utilities,debit,274.76,264674.45,345789537770,Airtel Prepaid,success
+381,2023-05-04,Peer-to-Peer,credit,73.29,264747.74,332190286468,Refund Coordinator,success
+382,2023-05-04,Peer-to-Peer,credit,424.66,265172.4,322776595080,Refund Coordinator,success
+383,2023-05-04,Shopping,debit,937.21,264235.19,330197294275,Myntra,success
+384,2023-05-06,Entertainment,debit,1427.66,262807.53,327654387317,BookMyShow,success
+385,2023-05-06,Travel,debit,436.7,262370.83,322682495705,Ola Cabs,success
+386,2023-05-06,Entertainment,debit,119.0,262251.83,310253283174,Spotify Premium,success
+387,2023-05-07,Groceries,debit,94.21,262157.62,398635036850,Zepto Instant,success
+388,2023-05-07,Peer-to-Peer,credit,2267.95,264425.57,390446811522,Cashback Partner,success
+389,2023-05-07,Travel,debit,410.07,264425.57,315025527221,Ola Cabs,failed
+390,2023-05-08,Peer-to-Peer,credit,4698.44,269124.01,338409514096,Cashback Partner,success
+391,2023-05-08,Bills & Utilities,debit,415.43,268708.58,324354388914,Tata Play DTH,success
+392,2023-05-08,Peer-to-Peer,credit,4218.59,272927.17,351452496658,Transfer Received,success
+393,2023-05-08,Food & Dining,debit,363.68,272563.49,314940129519,Swiggy,success
+394,2023-05-08,Shopping,debit,4131.7,268431.79,375062872848,Amazon India,success
+395,2023-05-09,Food & Dining,debit,461.74,267970.05,344970692130,Zomato,success
+396,2023-05-09,Food & Dining,debit,191.34,267778.71,359638999215,KFC Cafe,success
+397,2023-05-09,Peer-to-Peer,credit,614.65,268393.36,393875332109,Refund Coordinator,success
+398,2023-05-09,Bills & Utilities,debit,3069.66,265323.7,375792796953,BESCOM Electricity,success
+399,2023-05-09,Food & Dining,debit,159.57,265164.13,317955998738,Zomato,success
+400,2023-05-09,Peer-to-Peer,debit,588.61,264575.52,353921109226,Splitwise Settlement,success
+401,2023-05-09,Bills & Utilities,debit,373.34,264202.18,385344128580,Tata Play DTH,success
+402,2023-05-10,Peer-to-Peer,credit,1916.0,266118.18,394284961033,Salary Account,success
+403,2023-05-10,Travel,debit,327.59,265790.59,373020489458,Uber India,success
+404,2023-05-10,Travel,debit,249.52,265541.07,316980847634,Uber India,success
+405,2023-05-11,Groceries,debit,497.11,265043.96,354944998218,Local Kirana Store,success
+406,2023-05-11,Peer-to-Peer,debit,3046.2,261997.76,372931172434,Transfer to Friend,success
+407,2023-05-11,Food & Dining,debit,360.47,261997.76,367268577455,Zomato,failed
+408,2023-05-11,Bills & Utilities,debit,596.65,261401.11,384118462612,Tata Play DTH,success
+409,2023-05-11,Food & Dining,debit,355.68,261045.43,377615415244,Zomato,success
+410,2023-05-12,Entertainment,debit,223.77,260821.66,332880553972,Netflix India,success
+411,2023-05-12,Entertainment,debit,960.87,259860.79,361753085423,BookMyShow,success
+412,2023-05-12,Peer-to-Peer,credit,819.25,260680.04,367974575895,Refund Coordinator,success
+413,2023-05-12,Entertainment,debit,119.0,260561.04,340530600423,Spotify Premium,success
+414,2023-05-12,Food & Dining,debit,350.63,260561.04,395169211141,Zomato,pending
+415,2023-05-12,Entertainment,debit,1079.56,259481.48,334794905046,BookMyShow,success
+416,2023-05-13,Peer-to-Peer,credit,905.89,260387.37,355375531968,Salary Account,success
+417,2023-05-13,Bills & Utilities,debit,2575.06,260387.37,361048740764,BESCOM Electricity,failed
+418,2023-05-13,Bills & Utilities,debit,224.53,260162.84,360493043075,Tata Play DTH,success
+419,2023-05-14,Peer-to-Peer,debit,11731.03,248431.81,370525354915,Family Support,success
+420,2023-05-15,Peer-to-Peer,credit,1147.26,249579.07,313330372405,Transfer Received,success
+421,2023-05-15,Peer-to-Peer,credit,2859.73,252438.8,326971299902,Cashback Partner,success
+422,2023-05-15,Peer-to-Peer,credit,1007.64,253446.44,367518939154,Cashback Partner,success
+423,2023-05-15,Bills & Utilities,debit,641.73,252804.71,341556891692,Jio Fiber,success
+424,2023-05-15,Bills & Utilities,debit,241.1,252804.71,335207162106,Airtel Prepaid,failed
+425,2023-05-15,Shopping,debit,2698.31,250106.4,311815586789,Local Apparel Store,success
+426,2023-05-17,Food & Dining,debit,580.75,249525.65,380523061594,Zomato,success
+427,2023-05-17,Peer-to-Peer,credit,1816.33,251341.98,381077158613,Salary Account,success
+428,2023-05-17,Peer-to-Peer,credit,3450.43,254792.41,341408696309,Transfer Received,success
+429,2023-05-18,Bills & Utilities,debit,1025.84,253766.57,329114566330,Jio Fiber,success
+430,2023-05-18,Groceries,debit,362.41,253404.16,343606697649,Local Kirana Store,success
+431,2023-05-18,Peer-to-Peer,debit,3141.65,250262.51,384981073739,Self Transfer,success
+432,2023-05-18,Groceries,debit,115.13,250147.38,382210464452,Blinkit Grocery,success
+433,2023-05-18,Peer-to-Peer,credit,1493.13,251640.51,363230423552,Transfer Received,success
+434,2023-05-18,Peer-to-Peer,debit,6108.81,245531.7,343242104949,Self Transfer,success
+435,2023-05-19,Bills & Utilities,debit,1037.79,244493.91,374498124609,Jio Fiber,success
+436,2023-05-19,Travel,debit,6246.37,238247.54,313005638833,MakeMyTrip,success
+437,2023-05-19,Bills & Utilities,debit,338.57,237908.97,328272863630,Tata Play DTH,success
+438,2023-05-19,Shopping,debit,2478.64,235430.33,369292755472,Myntra,success
+439,2023-05-19,Peer-to-Peer,credit,677.32,236107.65,313114526966,Cashback Partner,success
+440,2023-05-20,Food & Dining,debit,363.71,235743.94,334967302699,Starbucks,success
+441,2023-05-20,Groceries,debit,141.81,235602.13,353413308068,Local Kirana Store,success
+442,2023-05-20,Groceries,debit,137.32,235464.81,343143710241,Zepto Instant,success
+443,2023-05-20,Bills & Utilities,debit,2841.26,232623.55,338145632637,BESCOM Electricity,success
+444,2023-05-21,Peer-to-Peer,credit,3112.24,235735.79,390953528018,Refund Coordinator,success
+445,2023-05-21,Peer-to-Peer,credit,3699.79,239435.58,369869659715,Cashback Partner,success
+446,2023-05-22,Travel,debit,153.83,239281.75,363749896624,Ola Cabs,success
+447,2023-05-22,Bills & Utilities,debit,747.64,238534.11,391357406541,Jio Fiber,success
+448,2023-05-24,Entertainment,debit,881.91,237652.2,325517381752,BookMyShow,success
+449,2023-05-24,Shopping,debit,666.94,236985.26,334614790696,Local Apparel Store,success
+450,2023-05-24,Peer-to-Peer,credit,226.75,237212.01,322485267740,Cashback Partner,success
+451,2023-05-25,Peer-to-Peer,credit,2793.53,240005.54,347810823641,Cashback Partner,success
+452,2023-05-25,Food & Dining,debit,89.8,239915.74,394025625941,Local Restaurant,success
+453,2023-05-26,Bills & Utilities,debit,3931.22,235984.52,330396617849,BESCOM Electricity,success
+454,2023-05-26,Food & Dining,debit,265.57,235718.95,358407493309,Local Restaurant,success
+455,2023-05-26,Peer-to-Peer,credit,2531.61,238250.56,369899306373,Transfer Received,success
+456,2023-05-27,Entertainment,debit,119.0,238131.56,336849923020,Spotify Premium,success
+457,2023-05-27,Entertainment,debit,783.13,238131.56,348734297160,BookMyShow,failed
+458,2023-05-27,Groceries,debit,1253.43,236878.13,349401750744,BigBasket,success
+459,2023-05-27,Travel,debit,480.21,236397.92,365236795051,Ola Cabs,success
+460,2023-05-27,Travel,debit,6494.94,229902.98,380764160484,MakeMyTrip,success
+461,2023-05-27,Shopping,debit,1915.92,227987.06,373130773639,Amazon India,success
+462,2023-05-27,Travel,debit,4332.8,223654.26,355035957891,MakeMyTrip,success
+463,2023-05-28,Peer-to-Peer,credit,896.97,224551.23,373811954513,Refund Coordinator,success
+464,2023-05-28,Travel,debit,1093.34,223457.89,381442690051,IRCTC Railways,success
+465,2023-05-28,Peer-to-Peer,credit,65124.72,288582.61,388755944874,Transfer Received,success
+466,2023-05-28,Entertainment,debit,1489.68,287092.93,378361290493,BookMyShow,success
+467,2023-05-28,Bills & Utilities,debit,625.28,286467.65,338853843103,Jio Fiber,success
+468,2023-05-28,Bills & Utilities,debit,380.25,286087.4,366025222939,Tata Play DTH,success
+469,2023-05-28,Entertainment,debit,1191.55,284895.85,342470715418,BookMyShow,success
+470,2023-05-28,Peer-to-Peer,debit,8593.6,276302.25,387740362076,Family Support,success
+471,2023-05-29,Travel,debit,830.38,275471.87,317159904489,IRCTC Railways,success
+472,2023-05-29,Bills & Utilities,debit,151.5,275320.37,311368438501,Airtel Prepaid,success
+473,2023-05-29,Peer-to-Peer,credit,37643.69,312964.06,355271293189,Transfer Received,success
+474,2023-05-29,Entertainment,debit,950.78,312013.28,316757100435,BookMyShow,success
+475,2023-05-29,Peer-to-Peer,credit,2605.1,314618.38,318233853168,Transfer Received,success
+476,2023-05-30,Travel,debit,308.51,314309.87,312036690944,Ola Cabs,success
+477,2023-05-30,Entertainment,debit,119.0,314190.87,339066453667,Spotify Premium,success
+478,2023-05-30,Groceries,debit,2844.08,311346.79,323469946873,BigBasket,success
+479,2023-05-31,Shopping,debit,3398.84,307947.95,389788839618,Amazon India,success
+480,2023-05-31,Peer-to-Peer,credit,2341.83,310289.78,359640355606,Cashback Partner,success
+481,2023-05-31,Peer-to-Peer,credit,1459.73,311749.51,349036382779,Cashback Partner,success
+482,2023-05-31,Groceries,debit,829.58,310919.93,364688384253,Zepto Instant,success
+483,2023-06-01,Entertainment,debit,412.99,310506.94,383760528512,Netflix India,success
+484,2023-06-01,Shopping,debit,1601.24,308905.7,357139290086,Flipkart,success
+485,2023-06-01,Peer-to-Peer,debit,1865.17,307040.53,344344389767,Self Transfer,success
+486,2023-06-01,Food & Dining,debit,192.61,306847.92,393641424786,KFC Cafe,success
+487,2023-06-02,Peer-to-Peer,debit,14967.79,291880.13,376077920216,Family Support,success
+488,2023-06-02,Bills & Utilities,debit,336.05,291544.08,315964124214,Airtel Prepaid,success
+489,2023-06-02,Peer-to-Peer,credit,1980.26,293524.34,348880202837,Transfer Received,success
+490,2023-06-02,Peer-to-Peer,credit,1645.97,295170.31,381769426215,Salary Account,success
+491,2023-06-02,Bills & Utilities,debit,363.81,295170.31,346552682308,Airtel Prepaid,pending
+492,2023-06-03,Entertainment,debit,863.22,294307.09,348661249955,BookMyShow,success
+493,2023-06-04,Groceries,debit,145.8,294161.29,310926103303,Zepto Instant,success
+494,2023-06-04,Groceries,debit,1265.34,292895.95,327649703650,BigBasket,success
+495,2023-06-04,Travel,debit,255.74,292640.21,325151845836,Uber India,success
+496,2023-06-05,Entertainment,debit,593.62,292046.59,338813711351,Netflix India,success
+497,2023-06-05,Bills & Utilities,debit,245.81,291800.78,359673559783,Tata Play DTH,success
+498,2023-06-06,Peer-to-Peer,credit,4515.64,291800.78,332852650422,Salary Account,failed
+499,2023-06-07,Travel,debit,228.58,291800.78,358251066021,IRCTC Railways,failed
+500,2023-06-07,Peer-to-Peer,credit,2579.43,291800.78,322037645092,Cashback Partner,failed
+501,2023-06-08,Peer-to-Peer,credit,4558.09,296358.87,333814307874,Cashback Partner,success
+502,2023-06-08,Food & Dining,debit,349.1,296009.77,364694753883,Zomato,success
+503,2023-06-09,Travel,debit,608.13,295401.64,389412637241,IRCTC Railways,success
+504,2023-06-09,Shopping,debit,2912.02,295401.64,349629489215,Myntra,pending
+505,2023-06-09,Peer-to-Peer,debit,1541.96,293859.68,354201691931,Self Transfer,success
+506,2023-06-09,Entertainment,debit,446.66,293413.02,360578044141,Netflix India,success
+507,2023-06-09,Entertainment,debit,655.16,292757.86,316461517535,BookMyShow,success
+508,2023-06-10,Shopping,debit,2143.78,290614.08,352051971672,Local Apparel Store,success
+509,2023-06-10,Travel,debit,8469.57,290614.08,322176574141,MakeMyTrip,failed
+510,2023-06-11,Peer-to-Peer,credit,542.16,291156.24,383512929847,Cashback Partner,success
+511,2023-06-11,Peer-to-Peer,credit,3871.89,295028.13,365147555192,Salary Account,success
+512,2023-06-11,Peer-to-Peer,debit,838.28,294189.85,321245183056,Transfer to Friend,success
+513,2023-06-11,Groceries,debit,1623.97,292565.88,353106846018,BigBasket,success
+514,2023-06-12,Travel,debit,214.96,292350.92,375256159052,Uber India,success
+515,2023-06-12,Peer-to-Peer,credit,3840.34,296191.26,316237174764,Transfer Received,success
+516,2023-06-12,Groceries,debit,369.93,295821.33,340663106900,Local Kirana Store,success
+517,2023-06-12,Peer-to-Peer,credit,4959.61,300780.94,370052422425,Salary Account,success
+518,2023-06-12,Travel,debit,1620.47,299160.47,322825594452,IRCTC Railways,success
+519,2023-06-13,Shopping,debit,2206.19,296954.28,346307729566,Myntra,success
+520,2023-06-13,Peer-to-Peer,debit,3024.19,293930.09,378297543799,Self Transfer,success
+521,2023-06-14,Peer-to-Peer,credit,4619.98,298550.07,337598324466,Cashback Partner,success
+522,2023-06-15,Food & Dining,debit,468.04,298550.07,328568015101,Swiggy,failed
+523,2023-06-15,Shopping,debit,3375.04,295175.03,343453080826,Amazon India,success
+524,2023-06-15,Bills & Utilities,debit,533.12,294641.91,356447033086,Jio Fiber,success
+525,2023-06-16,Peer-to-Peer,debit,981.95,293659.96,323323601256,Self Transfer,success
+526,2023-06-17,Travel,debit,9035.76,284624.2,366383001395,MakeMyTrip,success
+527,2023-06-17,Food & Dining,debit,237.54,284386.66,336327548961,Local Restaurant,success
+528,2023-06-18,Peer-to-Peer,credit,3337.5,287724.16,387751107529,Transfer Received,success
+529,2023-06-18,Peer-to-Peer,credit,1090.63,288814.79,372177739641,Cashback Partner,success
+530,2023-06-18,Peer-to-Peer,credit,2551.76,291366.55,386330756799,Salary Account,success
+531,2023-06-18,Travel,debit,1653.49,289713.06,388634422741,IRCTC Railways,success
+532,2023-06-18,Peer-to-Peer,credit,4189.59,293902.65,341965270533,Refund Coordinator,success
+533,2023-06-18,Groceries,debit,607.57,293295.08,355592223062,Blinkit Grocery,success
+534,2023-06-19,Travel,debit,736.22,292558.86,354370534935,Ola Cabs,success
+535,2023-06-19,Entertainment,debit,119.0,292439.86,337411604329,Spotify Premium,success
+536,2023-06-19,Groceries,debit,357.99,292081.87,354105585856,Zepto Instant,success
+537,2023-06-19,Food & Dining,debit,215.79,291866.08,326109315958,Local Restaurant,success
+538,2023-06-19,Peer-to-Peer,credit,2228.57,294094.65,397147635050,Transfer Received,success
+539,2023-06-19,Bills & Utilities,debit,603.39,293491.26,341357588688,Jio Fiber,success
+540,2023-06-19,Peer-to-Peer,credit,764.51,294255.77,316644328297,Salary Account,success
+541,2023-06-19,Travel,debit,8264.61,285991.16,376204792315,MakeMyTrip,success
+542,2023-06-20,Peer-to-Peer,credit,1210.52,287201.68,357906660609,Salary Account,success
+543,2023-06-20,Peer-to-Peer,credit,53175.67,340377.35,348366494883,Transfer Received,success
+544,2023-06-20,Food & Dining,debit,306.47,340070.88,379373118377,Local Restaurant,success
+545,2023-06-20,Bills & Utilities,debit,3266.2,336804.68,333521689530,BESCOM Electricity,success
+546,2023-06-20,Shopping,debit,1730.73,335073.95,344190892667,Amazon India,success
+547,2023-06-20,Entertainment,debit,119.0,334954.95,331581456761,Spotify Premium,success
+548,2023-06-21,Peer-to-Peer,debit,858.5,334096.45,380968134999,Splitwise Settlement,success
+549,2023-06-21,Peer-to-Peer,credit,56533.77,390630.22,376578783280,Transfer Received,success
+550,2023-06-21,Shopping,debit,1377.95,389252.27,365093189540,Amazon India,success
+551,2023-06-21,Peer-to-Peer,debit,6446.24,382806.03,383994931501,Family Support,success
+552,2023-06-22,Peer-to-Peer,credit,875.45,383681.48,335691588422,Transfer Received,success
+553,2023-06-22,Entertainment,debit,119.0,383562.48,368655115862,Spotify Premium,success
+554,2023-06-23,Food & Dining,debit,241.8,383320.68,321277049920,Zomato,success
+555,2023-06-23,Peer-to-Peer,credit,859.17,383320.68,353137296020,Salary Account,failed
+556,2023-06-23,Shopping,debit,4034.36,379286.32,366184923854,Amazon India,success
+557,2023-06-23,Entertainment,debit,412.95,378873.37,363621868061,Netflix India,success
+558,2023-06-24,Peer-to-Peer,debit,867.55,378005.82,394015177765,Splitwise Settlement,success
+559,2023-06-24,Food & Dining,debit,270.83,377734.99,399605188410,Swiggy,success
+560,2023-06-24,Peer-to-Peer,credit,2966.43,380701.42,386642811348,Salary Account,success
+561,2023-06-25,Food & Dining,debit,346.2,380355.22,334227643115,Swiggy,success
+562,2023-06-25,Peer-to-Peer,credit,3057.97,383413.19,334593960347,Refund Coordinator,success
+563,2023-06-25,Peer-to-Peer,debit,55.14,383358.05,396688666810,Splitwise Settlement,success
+564,2023-06-26,Peer-to-Peer,debit,4368.3,378989.75,380437580150,Self Transfer,success
+565,2023-06-27,Peer-to-Peer,debit,310.99,378678.76,355222883210,Splitwise Settlement,success
+566,2023-06-27,Travel,debit,441.8,378236.96,343370340719,Ola Cabs,success
+567,2023-06-27,Shopping,debit,770.82,377466.14,339932466836,Myntra,success
+568,2023-06-28,Bills & Utilities,debit,1115.79,376350.35,380854474097,Jio Fiber,success
+569,2023-06-28,Food & Dining,debit,145.31,376205.04,352514424927,KFC Cafe,success
+570,2023-06-29,Peer-to-Peer,credit,2136.04,378341.08,362000615389,Salary Account,success
+571,2023-06-29,Peer-to-Peer,credit,754.14,379095.22,343082588704,Cashback Partner,success
+572,2023-06-29,Shopping,debit,1851.47,377243.75,321150859603,Myntra,success
+573,2023-06-29,Peer-to-Peer,debit,4533.2,372710.55,355136671468,Self Transfer,success
+574,2023-06-29,Shopping,debit,5751.01,366959.54,399297664203,Amazon India,success
+575,2023-06-29,Peer-to-Peer,credit,226.24,367185.78,378300536158,Cashback Partner,success
+576,2023-06-30,Peer-to-Peer,credit,34833.41,402019.19,358792664434,Refund Coordinator,success
+577,2023-07-01,Food & Dining,debit,413.57,401605.62,367924624923,Zomato,success
+578,2023-07-01,Peer-to-Peer,credit,469.04,402074.66,363076690418,Transfer Received,success
+579,2023-07-01,Groceries,debit,103.1,401971.56,352837232521,Local Kirana Store,success
+580,2023-07-02,Shopping,debit,4532.5,397439.06,350499485934,Amazon India,success
+581,2023-07-02,Food & Dining,debit,395.82,397043.24,331148219046,KFC Cafe,success
+582,2023-07-02,Peer-to-Peer,credit,2045.12,399088.36,397617908007,Refund Coordinator,success
+583,2023-07-02,Peer-to-Peer,credit,1080.47,400168.83,339324680821,Salary Account,success
+584,2023-07-03,Peer-to-Peer,debit,326.51,399842.32,330649812514,Splitwise Settlement,success
+585,2023-07-03,Peer-to-Peer,debit,911.26,398931.06,375472434723,Splitwise Settlement,success
+586,2023-07-04,Groceries,debit,240.64,398690.42,324080411354,Blinkit Grocery,success
+587,2023-07-04,Peer-to-Peer,debit,5572.77,393117.65,328803298542,Family Support,success
+588,2023-07-04,Travel,debit,4009.95,393117.65,330407048298,MakeMyTrip,pending
+589,2023-07-04,Entertainment,debit,119.0,392998.65,373472916041,Spotify Premium,success
+590,2023-07-04,Groceries,debit,5200.0,500746.62,379446473393,Local Kirana Store,success
+591,2023-07-05,Entertainment,debit,119.0,392879.65,379428030126,Spotify Premium,success
+592,2023-07-05,Peer-to-Peer,debit,3492.47,389387.18,319260548687,Transfer to Friend,success
+593,2023-07-05,Shopping,debit,2034.28,387352.9,391938237222,Amazon India,success
+594,2023-07-05,Peer-to-Peer,credit,715.62,388068.52,356395812867,Cashback Partner,success
+595,2023-07-05,Food & Dining,debit,310.51,387758.01,368764118992,Starbucks,success
+596,2023-07-05,Peer-to-Peer,credit,594.59,388352.6,334812114984,Salary Account,success
+597,2023-07-06,Entertainment,debit,644.36,387708.24,348753954595,Netflix India,success
+598,2023-07-06,Bills & Utilities,debit,228.19,387480.05,392479311798,Tata Play DTH,success
+599,2023-07-06,Groceries,debit,929.73,386550.32,332528833585,Blinkit Grocery,success
+600,2023-07-06,Peer-to-Peer,debit,12616.71,373933.61,365111196790,Family Support,success
+601,2023-07-06,Travel,debit,796.06,373137.55,380914756794,Ola Cabs,success
+602,2023-07-07,Peer-to-Peer,debit,4860.65,368276.9,358151020806,Family Support,success
+603,2023-07-08,Peer-to-Peer,debit,547.07,367729.83,356473734989,Splitwise Settlement,success
+604,2023-07-09,Groceries,debit,439.52,367729.83,322484266503,Local Kirana Store,failed
+605,2023-07-09,Peer-to-Peer,credit,779.01,368508.84,328205210925,Salary Account,success
+606,2023-07-09,Shopping,debit,2930.74,365578.1,379604439520,Local Apparel Store,success
+607,2023-07-10,Travel,debit,502.59,365075.51,372945047945,IRCTC Railways,success
+608,2023-07-11,Bills & Utilities,debit,3598.8,361476.71,399525011804,BESCOM Electricity,success
+609,2023-07-12,Food & Dining,debit,228.99,361247.72,384553545376,Local Restaurant,success
+610,2023-07-12,Food & Dining,debit,272.28,360975.44,317729802783,Swiggy,success
+611,2023-07-13,Bills & Utilities,debit,305.55,360669.89,359064223245,Tata Play DTH,success
+612,2023-07-13,Peer-to-Peer,debit,992.14,359677.75,339787640991,Transfer to Friend,success
+613,2023-07-13,Peer-to-Peer,debit,3321.66,356356.09,359768067264,Transfer to Friend,success
+614,2023-07-14,Entertainment,debit,119.0,356237.09,345094994002,Spotify Premium,success
+615,2023-07-14,Shopping,debit,457.94,355779.15,397263207874,Amazon India,success
+616,2023-07-14,Shopping,debit,1944.65,353834.5,316060808646,Flipkart,success
+617,2023-07-14,Entertainment,debit,119.0,353715.5,311038784731,Spotify Premium,success
+618,2023-07-14,Peer-to-Peer,debit,720.62,352994.88,384210487177,Splitwise Settlement,success
+619,2023-07-15,Peer-to-Peer,credit,2991.74,355986.62,364867670216,Transfer Received,success
+620,2023-07-15,Entertainment,debit,992.6,354994.02,323122124310,BookMyShow,success
+621,2023-07-15,Food & Dining,debit,254.69,354739.33,334486082626,KFC Cafe,success
+622,2023-07-16,Entertainment,debit,773.79,353965.54,360485135309,BookMyShow,success
+623,2023-07-16,Groceries,debit,497.96,353467.58,356654808243,Local Kirana Store,success
+624,2023-07-17,Peer-to-Peer,credit,330.39,353467.58,369837778870,Refund Coordinator,failed
+625,2023-07-17,Peer-to-Peer,debit,10056.76,343410.82,315148335330,Family Support,success
+626,2023-07-17,Groceries,debit,2445.82,340965.0,364370416806,BigBasket,success
+627,2023-07-17,Food & Dining,debit,629.49,340335.51,314578423831,Zomato,success
+628,2023-07-18,Peer-to-Peer,credit,2642.43,342977.94,399825585114,Salary Account,success
+629,2023-07-18,Peer-to-Peer,credit,2860.01,345837.95,381422529489,Cashback Partner,success
+630,2023-07-19,Peer-to-Peer,credit,3799.78,349637.73,337702414405,Refund Coordinator,success
+631,2023-07-20,Entertainment,debit,119.0,349637.73,315038679330,Spotify Premium,failed
+632,2023-07-20,Peer-to-Peer,credit,4731.07,354368.8,369663231241,Refund Coordinator,success
+633,2023-07-21,Bills & Utilities,debit,991.59,353377.21,341856246530,Jio Fiber,success
+634,2023-07-21,Groceries,debit,414.33,352962.88,336767082869,Zepto Instant,success
+635,2023-07-22,Shopping,debit,3790.76,349172.12,339546333012,Flipkart,success
+636,2023-07-22,Entertainment,debit,545.47,348626.65,321978396081,Netflix India,success
+637,2023-07-22,Bills & Utilities,debit,1266.2,347360.45,362299852012,Jio Fiber,success
+638,2023-07-22,Peer-to-Peer,credit,4685.5,352045.95,335686040354,Refund Coordinator,success
+639,2023-07-22,Groceries,debit,405.4,351640.55,392216927702,Zepto Instant,success
+640,2023-07-22,Entertainment,debit,607.53,351033.02,324909210171,Netflix India,success
+641,2023-07-22,Peer-to-Peer,debit,186.75,350846.27,311044804631,Splitwise Settlement,success
+642,2023-07-23,Peer-to-Peer,credit,1841.13,352687.4,359205576553,Refund Coordinator,success
+643,2023-07-23,Shopping,debit,4891.49,352687.4,377059537317,Flipkart,failed
+644,2023-07-24,Peer-to-Peer,credit,3363.24,356050.64,345610968924,Cashback Partner,success
+645,2023-07-25,Shopping,debit,759.05,355291.59,349542469173,Local Apparel Store,success
+646,2023-07-25,Peer-to-Peer,debit,1106.38,354185.21,385975247489,Splitwise Settlement,success
+647,2023-07-25,Travel,debit,482.7,353702.51,330621820223,Ola Cabs,success
+648,2023-07-25,Food & Dining,debit,121.71,353580.8,319836536307,KFC Cafe,success
+649,2023-07-25,Peer-to-Peer,debit,966.41,352614.39,374063037301,Splitwise Settlement,success
+650,2023-07-26,Travel,debit,199.18,352415.21,363085830944,IRCTC Railways,success
+651,2023-07-26,Groceries,debit,767.99,351647.22,343021521734,Zepto Instant,success
+652,2023-07-26,Peer-to-Peer,credit,3458.51,355105.73,351402125586,Refund Coordinator,success
+653,2023-07-26,Travel,debit,521.02,354584.71,354175810632,Uber India,success
+654,2023-07-26,Groceries,debit,2645.18,351939.53,364485221242,BigBasket,success
+655,2023-07-26,Peer-to-Peer,debit,9035.67,351939.53,382736189616,Self Transfer,pending
+656,2023-07-26,Entertainment,debit,119.0,351820.53,380592229441,Spotify Premium,success
+657,2023-07-26,Peer-to-Peer,credit,2340.68,354161.21,362323134274,Cashback Partner,success
+658,2023-07-26,Peer-to-Peer,credit,560.3,354721.51,340505037014,Refund Coordinator,success
+659,2023-07-27,Bills & Utilities,debit,3232.41,354721.51,336682563177,BESCOM Electricity,failed
+660,2023-07-28,Food & Dining,debit,95.22,354626.29,337303508201,Local Restaurant,success
+661,2023-07-28,Travel,debit,9271.24,345355.05,389563800851,MakeMyTrip,success
+662,2023-07-28,Groceries,debit,324.21,345030.84,357666804620,Zepto Instant,success
+663,2023-07-29,Peer-to-Peer,debit,14557.25,330473.59,355457887471,Family Support,success
+664,2023-07-29,Peer-to-Peer,debit,6311.48,324162.11,317976347158,Self Transfer,success
+665,2023-07-30,Travel,debit,538.16,323623.95,314179034395,Uber India,success
+666,2023-07-31,Peer-to-Peer,debit,1370.42,322253.53,331359184821,Splitwise Settlement,success
+667,2023-07-31,Peer-to-Peer,credit,2478.74,324732.27,367488483093,Transfer Received,success
+668,2023-07-31,Entertainment,debit,1428.67,323303.6,334292929046,BookMyShow,success
+669,2023-07-31,Peer-to-Peer,credit,3579.1,326882.7,358714518210,Refund Coordinator,success
+670,2023-08-01,Bills & Utilities,debit,166.26,326716.44,314909259024,Airtel Prepaid,success
+671,2023-08-01,Peer-to-Peer,credit,3397.56,326716.44,360264782020,Transfer Received,pending
+672,2023-08-02,Food & Dining,debit,349.54,326366.9,370481761490,Starbucks,success
+673,2023-08-02,Bills & Utilities,debit,1817.62,324549.28,355576293746,BESCOM Electricity,success
+674,2023-08-02,Food & Dining,debit,238.09,324311.19,385694052138,Starbucks,success
+675,2023-08-02,Peer-to-Peer,debit,6482.41,317828.78,336296129423,Self Transfer,success
+676,2023-08-03,Peer-to-Peer,debit,4513.18,313315.6,361593862409,Self Transfer,success
+677,2023-08-03,Shopping,debit,5113.81,308201.79,361739594887,Amazon India,success
+678,2023-08-03,Shopping,debit,2829.11,305372.68,356504092250,Amazon India,success
+679,2023-08-03,Peer-to-Peer,credit,45574.5,350947.18,324073615133,Cashback Partner,success
+680,2023-08-03,Peer-to-Peer,debit,4810.98,346136.2,391322709529,Family Support,success
+681,2023-08-03,Groceries,debit,2173.77,343962.43,369017153384,BigBasket,success
+682,2023-08-04,Shopping,debit,4779.23,339183.2,391259054838,Flipkart,success
+683,2023-08-04,Peer-to-Peer,credit,4770.11,343953.31,381185200044,Refund Coordinator,success
+684,2023-08-04,Groceries,debit,250.99,343702.32,380820060086,Zepto Instant,success
+685,2023-08-04,Shopping,debit,1698.54,342003.78,396096309136,Flipkart,success
+686,2023-08-04,Food & Dining,debit,250.3,341753.48,349594474202,Starbucks,success
+687,2023-08-04,Bills & Utilities,debit,480.08,341273.4,385773650954,Jio Fiber,success
+688,2023-08-05,Shopping,debit,2032.97,339240.43,388236714650,Local Apparel Store,success
+689,2023-08-05,Groceries,debit,428.92,338811.51,325420240017,Local Kirana Store,success
+690,2023-08-06,Groceries,debit,72.51,338739.0,348295235858,Local Kirana Store,success
+691,2023-08-06,Shopping,debit,917.95,337821.05,373857570028,Local Apparel Store,success
+692,2023-08-06,Peer-to-Peer,credit,1705.07,339526.12,316907818141,Transfer Received,success
+693,2023-08-06,Food & Dining,debit,476.45,339049.67,361243552357,Zomato,success
+694,2023-08-06,Peer-to-Peer,debit,9662.9,329386.77,387806369922,Family Support,success
+695,2023-08-06,Entertainment,debit,119.0,329386.77,368228582114,Spotify Premium,pending
+696,2023-08-06,Shopping,debit,5324.28,324062.49,312801318240,Amazon India,success
+697,2023-08-07,Peer-to-Peer,credit,40355.1,364417.59,354906358513,Salary Account,success
+698,2023-08-07,Travel,debit,7681.67,356735.92,398663265480,MakeMyTrip,success
+699,2023-08-07,Groceries,debit,274.1,356461.82,348708874076,Zepto Instant,success
+700,2023-08-08,Travel,debit,759.56,355702.26,319104784862,Uber India,success
+701,2023-08-08,Bills & Utilities,debit,828.57,354873.69,389244975110,Jio Fiber,success
+702,2023-08-08,Food & Dining,debit,223.54,354650.15,372892819869,Zomato,success
+703,2023-08-09,Shopping,debit,3723.47,350926.68,378869608042,Flipkart,success
+704,2023-08-09,Shopping,debit,2857.9,348068.78,396534304106,Amazon India,success
+705,2023-08-09,Peer-to-Peer,debit,3271.16,344797.62,391716688353,Self Transfer,success
+706,2023-08-09,Entertainment,debit,469.04,344797.62,329963809884,Netflix India,pending
+707,2023-08-09,Peer-to-Peer,credit,1897.83,346695.45,336447453637,Salary Account,success
+708,2023-08-09,Peer-to-Peer,credit,421.68,347117.13,314406552814,Salary Account,success
+709,2023-08-09,Food & Dining,debit,167.18,346949.95,360788777178,Local Restaurant,success
+710,2023-08-10,Bills & Utilities,debit,927.96,346021.99,346161761436,Airtel Prepaid,success
+711,2023-08-10,Peer-to-Peer,credit,3424.73,349446.72,375223559101,Salary Account,success
+712,2023-08-11,Bills & Utilities,debit,452.4,348994.32,387145736371,Airtel Prepaid,success
+713,2023-08-11,Food & Dining,debit,251.23,348743.09,319345672970,Starbucks,success
+714,2023-08-11,Bills & Utilities,debit,266.92,348476.17,381586688524,Airtel Prepaid,success
+715,2023-08-12,Entertainment,debit,627.31,347848.86,358308659952,Netflix India,success
+716,2023-08-12,Shopping,debit,2719.93,345128.93,375330283432,Amazon India,success
+717,2023-08-13,Shopping,debit,1868.56,345128.93,344044977683,Local Apparel Store,failed
+718,2023-08-13,Groceries,debit,1750.69,343378.24,387252870609,BigBasket,success
+719,2023-08-13,Travel,debit,404.68,342973.56,369861360750,IRCTC Railways,success
+720,2023-08-14,Entertainment,debit,119.0,342854.56,369468036920,Spotify Premium,success
+721,2023-08-14,Shopping,debit,1799.21,341055.35,389679321190,Flipkart,success
+722,2023-08-14,Food & Dining,debit,404.68,340650.67,328718294573,Starbucks,success
+723,2023-08-14,Peer-to-Peer,debit,734.6,340650.67,319403806037,Splitwise Settlement,pending
+724,2023-08-15,Food & Dining,debit,323.22,340327.45,325579296252,Local Restaurant,success
+725,2023-08-15,Peer-to-Peer,credit,4998.89,345326.34,345306536727,Refund Coordinator,success
+726,2023-08-15,Travel,debit,267.9,345058.44,394854899169,IRCTC Railways,success
+727,2023-08-15,Entertainment,debit,119.0,344939.44,350174243481,Spotify Premium,success
+728,2023-08-16,Entertainment,debit,1306.01,343633.43,385153759469,BookMyShow,success
+729,2023-08-16,Peer-to-Peer,credit,3119.58,346753.01,368072755484,Refund Coordinator,success
+730,2023-08-16,Shopping,debit,4635.71,342117.3,338505396895,Flipkart,success
+731,2023-08-17,Groceries,debit,1026.35,341090.95,346966574397,Zepto Instant,success
+732,2023-08-17,Food & Dining,debit,326.64,340764.31,327254072391,Swiggy,success
+733,2023-08-17,Peer-to-Peer,debit,5543.79,335220.52,373794574229,Family Support,success
+734,2023-08-17,Bills & Utilities,debit,843.86,334376.66,361282828647,Jio Fiber,success
+735,2023-08-18,Peer-to-Peer,credit,1163.75,335540.41,312619536347,Cashback Partner,success
+736,2023-08-18,Peer-to-Peer,credit,3637.19,339177.6,350429213020,Salary Account,success
+737,2023-08-19,Food & Dining,debit,538.04,338639.56,383675421091,Zomato,success
+738,2023-08-19,Peer-to-Peer,credit,2989.79,341629.35,333265396907,Cashback Partner,success
+739,2023-08-20,Food & Dining,debit,541.43,341629.35,393861403064,Swiggy,pending
+740,2023-08-20,Peer-to-Peer,debit,9073.3,332556.05,373389946376,Self Transfer,success
+741,2023-08-20,Groceries,debit,258.38,332297.67,351326920956,Local Kirana Store,success
+742,2023-08-20,Groceries,debit,58.74,332238.93,389254072819,Local Kirana Store,success
+743,2023-08-20,Bills & Utilities,debit,1768.8,330470.13,315496520572,BESCOM Electricity,success
+744,2023-08-20,Travel,debit,1466.83,329003.3,380939752336,IRCTC Railways,success
+745,2023-08-20,Bills & Utilities,debit,1952.48,327050.82,323420605554,BESCOM Electricity,success
+746,2023-08-21,Groceries,debit,1314.31,325736.51,363523363991,Blinkit Grocery,success
+747,2023-08-21,Peer-to-Peer,credit,2609.6,328346.11,312971381547,Salary Account,success
+748,2023-08-21,Entertainment,debit,119.0,328227.11,398461525320,Spotify Premium,success
+749,2023-08-21,Groceries,debit,1098.38,327128.73,374767446878,Zepto Instant,success
+750,2023-08-21,Travel,debit,784.58,326344.15,310949997443,Ola Cabs,success
+751,2023-08-22,Entertainment,debit,298.98,326045.17,354866124565,Netflix India,success
+752,2023-08-22,Peer-to-Peer,debit,13410.42,312634.75,322938731418,Family Support,success
+753,2023-08-23,Entertainment,debit,562.68,312072.07,368994199524,Netflix India,success
+754,2023-08-24,Food & Dining,debit,166.05,312072.07,392123434480,Zomato,failed
+755,2023-08-25,Groceries,debit,807.19,311264.88,378028745923,BigBasket,success
+756,2023-08-25,Peer-to-Peer,debit,2357.89,308906.99,324286607331,Transfer to Friend,success
+757,2023-08-25,Food & Dining,debit,615.45,308291.54,362207628908,Zomato,success
+758,2023-08-25,Groceries,debit,65.36,308226.18,345980882139,Local Kirana Store,success
+759,2023-08-25,Peer-to-Peer,credit,4656.71,312882.89,363713837418,Cashback Partner,success
+760,2023-08-25,Food & Dining,debit,104.26,312778.63,372247543291,KFC Cafe,success
+761,2023-08-26,Peer-to-Peer,credit,4581.86,317360.49,316558699292,Salary Account,success
+762,2023-08-26,Bills & Utilities,debit,601.67,316758.82,363830697903,Tata Play DTH,success
+763,2023-08-27,Shopping,debit,807.1,316758.82,392749787993,Local Apparel Store,failed
+764,2023-08-27,Entertainment,debit,487.44,316271.38,395546044253,Netflix India,success
+765,2023-08-29,Entertainment,debit,328.56,315942.82,379141127742,Netflix India,success
+766,2023-08-29,Food & Dining,debit,294.28,315648.54,363827870775,Local Restaurant,success
+767,2023-08-29,Bills & Utilities,debit,622.58,315025.96,392584909491,Tata Play DTH,success
+768,2023-08-29,Food & Dining,debit,368.44,314657.52,371822274462,KFC Cafe,success
+769,2023-08-29,Shopping,debit,2504.43,312153.09,355530110765,Local Apparel Store,success
+770,2023-08-30,Peer-to-Peer,credit,1102.88,312153.09,364353215100,Cashback Partner,pending
+771,2023-08-30,Food & Dining,debit,331.29,312153.09,325832002040,Swiggy,failed
+772,2023-08-30,Peer-to-Peer,credit,36672.37,348825.46,337054035904,Salary Account,success
+773,2023-08-30,Peer-to-Peer,credit,4524.62,353350.08,383152238470,Salary Account,success
+774,2023-08-31,Food & Dining,debit,168.91,353181.17,376267076088,Zomato,success
+775,2023-08-31,Entertainment,debit,558.2,352622.97,340808613908,BookMyShow,success
+776,2023-09-01,Food & Dining,debit,383.48,352239.49,332610186254,Starbucks,success
+777,2023-09-01,Peer-to-Peer,credit,3876.07,352239.49,374817339612,Transfer Received,failed
+778,2023-09-02,Peer-to-Peer,credit,3863.41,356102.9,379803697372,Refund Coordinator,success
+779,2023-09-02,Shopping,debit,2206.19,353896.71,369367777650,Flipkart,success
+780,2023-09-02,Bills & Utilities,debit,237.67,353659.04,389577260320,Airtel Prepaid,success
+781,2023-09-03,Peer-to-Peer,credit,74928.6,428587.64,333592563751,Refund Coordinator,success
+782,2023-09-04,Food & Dining,debit,362.39,428225.25,345994179369,Zomato,success
+783,2023-09-04,Groceries,debit,320.51,427904.74,385385442304,BigBasket,success
+784,2023-09-04,Groceries,debit,318.19,427904.74,389090470623,Local Kirana Store,pending
+785,2023-09-05,Peer-to-Peer,debit,488.79,427415.95,358840992300,Splitwise Settlement,success
+786,2023-09-05,Food & Dining,debit,344.36,427071.59,333371678803,KFC Cafe,success
+787,2023-09-05,Travel,debit,3225.2,423846.39,375943362450,MakeMyTrip,success
+788,2023-09-05,Peer-to-Peer,credit,2103.87,425950.26,362099325075,Transfer Received,success
+789,2023-09-05,Peer-to-Peer,debit,1729.32,424220.94,353000464017,Transfer to Friend,success
+790,2023-09-06,Entertainment,debit,1156.09,423064.85,377251011241,BookMyShow,success
+791,2023-09-06,Travel,debit,1529.48,421535.37,362385174879,IRCTC Railways,success
+792,2023-09-06,Travel,debit,787.84,420747.53,357198603630,IRCTC Railways,success
+793,2023-09-06,Groceries,debit,45.49,420702.04,322328177300,Local Kirana Store,success
+794,2023-09-06,Groceries,debit,169.09,420702.04,315577668407,Local Kirana Store,failed
+795,2023-09-06,Entertainment,debit,510.41,420191.63,343035749007,Netflix India,success
+796,2023-09-06,Shopping,debit,1382.59,418809.04,397818373247,Local Apparel Store,success
+797,2023-09-07,Entertainment,debit,980.57,417828.47,343547155302,BookMyShow,success
+798,2023-09-07,Peer-to-Peer,debit,3590.59,414237.88,324449992742,Self Transfer,success
+799,2023-09-07,Food & Dining,debit,178.66,414237.88,382794835524,Local Restaurant,pending
+800,2023-09-07,Peer-to-Peer,credit,1838.49,416076.37,348488941234,Salary Account,success
+801,2023-09-08,Entertainment,debit,602.69,415473.68,378114185329,BookMyShow,success
+802,2023-09-08,Travel,debit,143.59,415473.68,345786023679,Ola Cabs,failed
+803,2023-09-09,Groceries,debit,211.39,415262.29,338370980262,Local Kirana Store,success
+804,2023-09-09,Peer-to-Peer,debit,626.35,414635.94,369477086860,Splitwise Settlement,success
+805,2023-09-09,Shopping,debit,1218.34,413417.6,350115216730,Amazon India,success
+806,2023-09-09,Shopping,debit,3169.61,410247.99,356768303350,Myntra,success
+807,2023-09-10,Entertainment,debit,284.32,409963.67,343350054373,BookMyShow,success
+808,2023-09-10,Peer-to-Peer,debit,850.85,409112.82,396557677104,Splitwise Settlement,success
+809,2023-09-10,Bills & Utilities,debit,19500.0,481246.62,357681757624,BESCOM Electricity,success
+810,2023-09-11,Food & Dining,debit,201.84,408910.98,377137705878,KFC Cafe,success
+811,2023-09-11,Peer-to-Peer,credit,1440.41,410351.39,353700020163,Cashback Partner,success
+812,2023-09-11,Bills & Utilities,debit,768.97,409582.42,322818980291,Jio Fiber,success
+813,2023-09-12,Groceries,debit,195.21,409387.21,356374809666,Zepto Instant,success
+814,2023-09-12,Bills & Utilities,debit,213.57,409173.64,371469971065,Airtel Prepaid,success
+815,2023-09-12,Peer-to-Peer,credit,1785.7,410959.34,326338378238,Salary Account,success
+816,2023-09-12,Peer-to-Peer,credit,481.07,411440.41,365423166620,Transfer Received,success
+817,2023-09-13,Peer-to-Peer,credit,2711.72,414152.13,378481931571,Salary Account,success
+818,2023-09-13,Entertainment,debit,367.11,413785.02,392795304183,Netflix India,success
+819,2023-09-13,Peer-to-Peer,credit,2087.77,415872.79,372481072548,Refund Coordinator,success
+820,2023-09-13,Shopping,debit,4317.35,411555.44,389607365963,Amazon India,success
+821,2023-09-14,Peer-to-Peer,credit,1413.04,412968.48,319541213539,Cashback Partner,success
+822,2023-09-15,Groceries,debit,1098.21,411870.27,369899017697,Blinkit Grocery,success
+823,2023-09-15,Shopping,debit,609.41,411260.86,364031073699,Local Apparel Store,success
+824,2023-09-15,Groceries,debit,621.31,410639.55,357949044415,Zepto Instant,success
+825,2023-09-15,Bills & Utilities,debit,1640.46,408999.09,354858713884,BESCOM Electricity,success
+826,2023-09-15,Bills & Utilities,debit,953.82,408045.27,379325061825,Airtel Prepaid,success
+827,2023-09-16,Bills & Utilities,debit,404.58,407640.69,320400876722,Jio Fiber,success
+828,2023-09-16,Travel,debit,731.79,406908.9,330903404329,Ola Cabs,success
+829,2023-09-16,Peer-to-Peer,credit,3800.49,406908.9,381216698031,Refund Coordinator,pending
+830,2023-09-16,Peer-to-Peer,credit,3517.57,410426.47,395719059408,Transfer Received,success
+831,2023-09-16,Shopping,debit,767.87,409658.6,340388543817,Myntra,success
+832,2023-09-17,Peer-to-Peer,credit,3981.1,409658.6,382775365431,Refund Coordinator,pending
+833,2023-09-17,Groceries,debit,308.81,409349.79,359199749752,Blinkit Grocery,success
+834,2023-09-17,Groceries,debit,1011.32,408338.47,398306805133,BigBasket,success
+835,2023-09-17,Entertainment,debit,592.89,407745.58,364711681807,Netflix India,success
+836,2023-09-17,Entertainment,debit,119.0,407626.58,365850347042,Spotify Premium,success
+837,2023-09-17,Shopping,debit,5087.2,402539.38,349536760268,Amazon India,success
+838,2023-09-18,Shopping,debit,3554.8,398984.58,336316679254,Amazon India,success
+839,2023-09-18,Shopping,debit,1222.87,397761.71,367794573571,Local Apparel Store,success
+840,2023-09-18,Entertainment,debit,119.0,397642.71,359191700778,Spotify Premium,success
+841,2023-09-18,Peer-to-Peer,credit,373.37,398016.08,328627742603,Cashback Partner,success
+842,2023-09-18,Peer-to-Peer,credit,2478.89,400494.97,330159639999,Salary Account,success
+843,2023-09-19,Shopping,debit,1218.82,399276.15,347512864533,Local Apparel Store,success
+844,2023-09-19,Groceries,debit,193.97,399082.18,327098125454,Local Kirana Store,success
+845,2023-09-19,Travel,debit,728.56,398353.62,385475787002,Ola Cabs,success
+846,2023-09-19,Peer-to-Peer,debit,13693.9,384659.72,329778834782,Family Support,success
+847,2023-09-19,Peer-to-Peer,debit,1018.22,383641.5,363511180007,Splitwise Settlement,success
+848,2023-09-19,Groceries,debit,951.95,382689.55,362647557435,Blinkit Grocery,success
+849,2023-09-19,Travel,debit,748.99,381940.56,348216477934,Uber India,success
+850,2023-09-19,Peer-to-Peer,credit,1967.76,383908.32,328467842838,Refund Coordinator,success
+851,2023-09-19,Travel,debit,4660.04,379248.28,320470769686,MakeMyTrip,success
+852,2023-09-19,Food & Dining,debit,278.13,378970.15,381949503485,KFC Cafe,success
+853,2023-09-19,Peer-to-Peer,credit,386.62,379356.77,366679807666,Transfer Received,success
+854,2023-09-19,Peer-to-Peer,credit,3633.08,382989.85,348099323196,Salary Account,success
+855,2023-09-20,Food & Dining,debit,156.7,382833.15,381004557547,Local Restaurant,success
+856,2023-09-20,Food & Dining,debit,520.01,382833.15,390403932075,Swiggy,failed
+857,2023-09-20,Travel,debit,405.98,382427.17,337930310965,Ola Cabs,success
+858,2023-09-20,Entertainment,debit,330.45,382096.72,349771944292,Netflix India,success
+859,2023-09-21,Shopping,debit,893.98,381202.74,368629611055,Amazon India,success
+860,2023-09-21,Food & Dining,debit,229.39,380973.35,317529826976,Swiggy,success
+861,2023-09-22,Peer-to-Peer,credit,2419.67,383393.02,343324998553,Cashback Partner,success
+862,2023-09-22,Groceries,debit,1194.82,382198.2,382789306985,Blinkit Grocery,success
+863,2023-09-23,Shopping,debit,1060.84,381137.36,344074911017,Flipkart,success
+864,2023-09-23,Bills & Utilities,debit,618.58,380518.78,386819368158,Airtel Prepaid,success
+865,2023-09-24,Groceries,debit,574.23,379944.55,336793181431,Zepto Instant,success
+866,2023-09-24,Peer-to-Peer,credit,4825.11,384769.66,365394258163,Transfer Received,success
+867,2023-09-25,Entertainment,debit,364.49,384405.17,347596107501,BookMyShow,success
+868,2023-09-25,Peer-to-Peer,credit,1671.1,386076.27,389853318198,Cashback Partner,success
+869,2023-09-25,Travel,debit,661.9,386076.27,347225963396,Uber India,failed
+870,2023-09-26,Peer-to-Peer,credit,488.31,386564.58,332246429692,Refund Coordinator,success
+871,2023-09-26,Bills & Utilities,debit,729.56,385835.02,390967385998,Jio Fiber,success
+872,2023-09-27,Travel,debit,663.67,385171.35,379328877527,Uber India,success
+873,2023-09-27,Travel,debit,750.31,384421.04,328440792203,Uber India,success
+874,2023-09-27,Food & Dining,debit,479.62,383941.42,369067478461,Zomato,success
+875,2023-09-28,Peer-to-Peer,credit,62.85,384004.27,389816044106,Cashback Partner,success
+876,2023-09-28,Entertainment,debit,482.09,383522.18,337252914962,Netflix India,success
+877,2023-09-28,Peer-to-Peer,credit,760.76,384282.94,351381056947,Transfer Received,success
+878,2023-09-28,Peer-to-Peer,credit,4836.6,389119.54,328068364449,Transfer Received,success
+879,2023-09-28,Bills & Utilities,debit,516.23,388603.31,392421193254,Airtel Prepaid,success
+880,2023-09-28,Peer-to-Peer,credit,3200.27,391803.58,313019452837,Salary Account,success
+881,2023-09-28,Shopping,debit,4099.97,387703.61,328028474723,Amazon India,success
+882,2023-09-29,Entertainment,debit,293.99,387409.62,380145249980,Netflix India,success
+883,2023-09-29,Peer-to-Peer,credit,39296.53,426706.15,377778507811,Salary Account,success
+884,2023-09-29,Shopping,debit,1296.14,425410.01,386358134188,Myntra,success
+885,2023-09-30,Peer-to-Peer,credit,44616.48,470026.49,387588255240,Salary Account,success
+886,2023-09-30,Bills & Utilities,debit,1118.97,468907.52,339837033709,Jio Fiber,success
+887,2023-09-30,Entertainment,debit,642.47,468265.05,388873384244,Netflix India,success
+888,2023-09-30,Shopping,debit,4841.27,463423.78,312474568341,Amazon India,success
+889,2023-09-30,Travel,debit,249.56,463174.22,326820692304,Uber India,success
+890,2023-09-30,Food & Dining,debit,613.57,462560.65,392766896206,Zomato,success
+891,2023-09-30,Bills & Utilities,debit,1199.65,461361.0,353787620714,Jio Fiber,success
+892,2023-10-01,Shopping,debit,799.73,460561.27,365171764353,Amazon India,success
+893,2023-10-01,Entertainment,debit,438.88,460122.39,377150619363,BookMyShow,success
+894,2023-10-02,Groceries,debit,47.25,460075.14,380097172524,Local Kirana Store,success
+895,2023-10-02,Entertainment,debit,119.0,460075.14,372217227529,Spotify Premium,pending
+896,2023-10-02,Entertainment,debit,611.54,459463.6,390856665604,Netflix India,success
+897,2023-10-02,Peer-to-Peer,credit,3901.49,463365.09,359110627080,Refund Coordinator,success
+898,2023-10-03,Travel,debit,9458.64,453906.45,348118842437,MakeMyTrip,success
+899,2023-10-04,Food & Dining,debit,218.19,453688.26,384708060141,Local Restaurant,success
+900,2023-10-04,Travel,debit,4683.65,449004.61,338454895342,MakeMyTrip,success
+901,2023-10-04,Peer-to-Peer,debit,1042.68,449004.61,348417561723,Splitwise Settlement,failed
+902,2023-10-05,Peer-to-Peer,credit,1494.0,450498.61,338060659153,Cashback Partner,success
+903,2023-10-05,Shopping,debit,4712.32,445786.29,320407323230,Amazon India,success
+904,2023-10-05,Entertainment,debit,589.34,445196.95,375837931249,Netflix India,success
+905,2023-10-06,Peer-to-Peer,debit,1199.21,443997.74,345895299666,Splitwise Settlement,success
+906,2023-10-06,Shopping,debit,802.7,443195.04,367084141109,Myntra,success
+907,2023-10-07,Peer-to-Peer,debit,13774.44,429420.6,372126732054,Family Support,success
+908,2023-10-07,Shopping,debit,2225.62,427194.98,375795549890,Local Apparel Store,success
+909,2023-10-07,Groceries,debit,342.88,426852.1,312125335120,Local Kirana Store,success
+910,2023-10-08,Travel,debit,1486.81,425365.29,324644809380,IRCTC Railways,success
+911,2023-10-09,Bills & Utilities,debit,702.94,425365.29,360814768528,Airtel Prepaid,failed
+912,2023-10-09,Entertainment,debit,1458.83,425365.29,391002517182,BookMyShow,failed
+913,2023-10-09,Travel,debit,402.7,424962.59,396050721192,Ola Cabs,success
+914,2023-10-09,Shopping,debit,1711.69,423250.9,367560985593,Local Apparel Store,success
+915,2023-10-10,Peer-to-Peer,debit,2088.28,421162.62,349493351082,Self Transfer,success
+916,2023-10-10,Peer-to-Peer,credit,1968.56,423131.18,381699677063,Transfer Received,success
+917,2023-10-10,Peer-to-Peer,debit,848.1,422283.08,312710408515,Splitwise Settlement,success
+918,2023-10-11,Peer-to-Peer,credit,4768.52,427051.6,371300130688,Refund Coordinator,success
+919,2023-10-11,Peer-to-Peer,credit,2781.91,429833.51,356763543993,Cashback Partner,success
+920,2023-10-11,Food & Dining,debit,262.2,429571.31,389981248822,KFC Cafe,success
+921,2023-10-11,Peer-to-Peer,debit,268.28,429303.03,379181869785,Splitwise Settlement,success
+922,2023-10-11,Groceries,debit,375.5,428927.53,379966234827,Zepto Instant,success
+923,2023-10-12,Travel,debit,1593.65,427333.88,348528326337,MakeMyTrip,success
+924,2023-10-12,Peer-to-Peer,credit,4695.59,432029.47,368736087018,Transfer Received,success
+925,2023-10-12,Groceries,debit,1166.56,430862.91,352305910367,Zepto Instant,success
+926,2023-10-12,Food & Dining,debit,293.5,430569.41,317335666262,KFC Cafe,success
+927,2023-10-13,Entertainment,debit,528.23,430041.18,331259980231,Netflix India,success
+928,2023-10-13,Peer-to-Peer,credit,2729.32,430041.18,346885419886,Transfer Received,failed
+929,2023-10-13,Bills & Utilities,debit,2898.63,427142.55,389066407317,BESCOM Electricity,success
+930,2023-10-13,Shopping,debit,2151.91,424990.64,364735748936,Local Apparel Store,success
+931,2023-10-14,Groceries,debit,1236.79,423753.85,361704230501,Blinkit Grocery,success
+932,2023-10-14,Peer-to-Peer,debit,889.63,422864.22,374893922028,Transfer to Friend,success
+933,2023-10-15,Travel,debit,12362.85,410501.37,346066520002,MakeMyTrip,success
+934,2023-10-15,Shopping,debit,3561.82,406939.55,329562726630,Amazon India,success
+935,2023-10-15,Groceries,debit,177.43,406762.12,358834126544,Zepto Instant,success
+936,2023-10-15,Peer-to-Peer,credit,48321.52,455083.64,381780363780,Transfer Received,success
+937,2023-10-15,Groceries,debit,129.24,454954.4,331270234907,Local Kirana Store,success
+938,2023-10-16,Peer-to-Peer,credit,911.3,455865.7,332949449948,Cashback Partner,success
+939,2023-10-16,Peer-to-Peer,credit,717.16,456582.86,324414254357,Transfer Received,success
+940,2023-10-16,Peer-to-Peer,credit,3238.32,459821.18,311264079309,Cashback Partner,success
+941,2023-10-17,Peer-to-Peer,credit,3386.64,463207.82,399303512708,Salary Account,success
+942,2023-10-17,Peer-to-Peer,credit,4351.67,467559.49,350863986941,Salary Account,success
+943,2023-10-18,Bills & Utilities,debit,851.65,466707.84,398490186998,Airtel Prepaid,success
+944,2023-10-18,Bills & Utilities,debit,935.65,465772.19,317692893663,BESCOM Electricity,success
+945,2023-10-19,Peer-to-Peer,debit,10988.7,454783.49,321313789766,Family Support,success
+946,2023-10-19,Bills & Utilities,debit,899.31,453884.18,374943510626,Airtel Prepaid,success
+947,2023-10-19,Peer-to-Peer,credit,2997.73,456881.91,376114073751,Salary Account,success
+948,2023-10-19,Bills & Utilities,debit,926.38,455955.53,355960725936,Airtel Prepaid,success
+949,2023-10-19,Peer-to-Peer,credit,64113.02,520068.55,354468416324,Salary Account,success
+950,2023-10-19,Travel,debit,1716.28,518352.27,399913273043,IRCTC Railways,success
+951,2023-10-20,Groceries,debit,437.12,517915.15,373560785268,Blinkit Grocery,success
+952,2023-10-20,Bills & Utilities,debit,433.81,517481.34,343079275638,Jio Fiber,success
+953,2023-10-20,Peer-to-Peer,debit,1172.38,516308.96,378992930627,Splitwise Settlement,success
+954,2023-10-20,Peer-to-Peer,credit,2690.74,518999.7,396349921526,Refund Coordinator,success
+955,2023-10-21,Peer-to-Peer,credit,3649.57,522649.27,320169565804,Refund Coordinator,success
+956,2023-10-22,Entertainment,debit,281.58,522367.69,340004095947,Netflix India,success
+957,2023-10-22,Shopping,debit,999.89,521367.8,324719032266,Myntra,success
+958,2023-10-23,Shopping,debit,802.94,520564.86,387244839493,Local Apparel Store,success
+959,2023-10-23,Shopping,debit,5449.33,515115.53,366621454043,Amazon India,success
+960,2023-10-23,Food & Dining,debit,171.77,514943.76,345267264449,Local Restaurant,success
+961,2023-10-23,Peer-to-Peer,debit,1113.71,513830.05,327148028481,Transfer to Friend,success
+962,2023-10-23,Travel,debit,163.77,513666.28,314882647771,Uber India,success
+963,2023-10-23,Travel,debit,12993.74,500672.54,378792394788,MakeMyTrip,success
+964,2023-10-24,Food & Dining,debit,642.34,500030.2,370961466324,Zomato,success
+965,2023-10-24,Peer-to-Peer,credit,1951.41,501981.61,391716286953,Cashback Partner,success
+966,2023-10-24,Peer-to-Peer,credit,4844.76,506826.37,347069613572,Refund Coordinator,success
+967,2023-10-24,Peer-to-Peer,credit,1865.35,508691.72,354097703869,Cashback Partner,success
+968,2023-10-25,Travel,debit,264.64,508427.08,378579590844,Uber India,success
+969,2023-10-25,Peer-to-Peer,debit,4343.53,504083.55,392686651585,Transfer to Friend,success
+970,2023-10-25,Entertainment,debit,499.38,503584.17,336789569799,Netflix India,success
+971,2023-10-25,Groceries,debit,350.31,503233.86,334441394475,Blinkit Grocery,success
+972,2023-10-25,Groceries,debit,360.45,502873.41,393352005317,Local Kirana Store,success
+973,2023-10-26,Peer-to-Peer,debit,12932.46,489940.95,359627240844,Family Support,success
+974,2023-10-26,Entertainment,debit,1069.94,488871.01,333305577522,BookMyShow,success
+975,2023-10-27,Peer-to-Peer,credit,4580.44,488871.01,357416339068,Transfer Received,pending
+976,2023-10-27,Shopping,debit,3101.91,485769.1,377472990836,Myntra,success
+977,2023-10-27,Groceries,debit,741.78,485769.1,359762007562,Zepto Instant,failed
+978,2023-10-29,Bills & Utilities,debit,574.36,485194.74,364270288521,Tata Play DTH,success
+979,2023-10-29,Peer-to-Peer,credit,1060.71,486255.45,373502421822,Cashback Partner,success
+980,2023-10-30,Bills & Utilities,debit,537.84,485717.61,379857174949,Tata Play DTH,success
+981,2023-10-30,Shopping,debit,2866.39,482851.22,398700110736,Flipkart,success
+982,2023-10-30,Entertainment,debit,1338.71,481512.51,311964356088,BookMyShow,success
+983,2023-10-31,Peer-to-Peer,credit,2442.09,483954.6,352512739854,Refund Coordinator,success
+984,2023-10-31,Entertainment,debit,119.0,483835.6,355097694295,Spotify Premium,success
+985,2023-10-31,Bills & Utilities,debit,224.13,483611.47,315228352697,Tata Play DTH,success
+986,2023-10-31,Peer-to-Peer,credit,3823.23,487434.7,390176698027,Cashback Partner,success
+987,2023-10-31,Peer-to-Peer,credit,1471.0,488905.7,317875943367,Cashback Partner,success
+988,2023-11-01,Travel,debit,641.92,488263.78,369692205573,Uber India,success
+989,2023-11-01,Entertainment,debit,310.37,487953.41,392408291813,BookMyShow,success
+990,2023-11-02,Peer-to-Peer,credit,1874.49,487953.41,388640647410,Cashback Partner,failed
+991,2023-11-02,Groceries,debit,1572.16,486381.25,393696878442,BigBasket,success
+992,2023-11-02,Travel,debit,518.97,485862.28,344898308423,Ola Cabs,success
+993,2023-11-03,Bills & Utilities,debit,1786.05,484076.23,327875507868,BESCOM Electricity,success
+994,2023-11-03,Travel,debit,712.07,483364.16,318696507874,Ola Cabs,success
+995,2023-11-03,Shopping,debit,512.22,482851.94,379807246543,Local Apparel Store,success
+996,2023-11-03,Peer-to-Peer,credit,3339.03,486190.97,379000516292,Cashback Partner,success
+997,2023-11-04,Peer-to-Peer,credit,2993.32,489184.29,394486276209,Salary Account,success
+998,2023-11-04,Shopping,debit,3204.96,485979.33,332386193006,Myntra,success
+999,2023-11-05,Groceries,debit,933.25,485046.08,370472387877,Zepto Instant,success
+1000,2023-11-06,Peer-to-Peer,credit,122.77,485168.85,363892637350,Transfer Received,success
+1001,2023-11-06,Peer-to-Peer,credit,2512.04,487680.89,372242695073,Transfer Received,success
+1002,2023-11-07,Food & Dining,debit,281.68,487399.21,392179470516,KFC Cafe,success
+1003,2023-11-07,Peer-to-Peer,credit,1185.82,488585.03,373760839807,Salary Account,success
+1004,2023-11-07,Food & Dining,debit,355.32,488585.03,381749424594,Zomato,failed
+1005,2023-11-07,Peer-to-Peer,credit,992.66,489577.69,390374729014,Salary Account,success
+1006,2023-11-07,Peer-to-Peer,debit,846.39,488731.3,335971229751,Splitwise Settlement,success
+1007,2023-11-08,Shopping,debit,2775.58,485955.72,360847879630,Local Apparel Store,success
+1008,2023-11-08,Entertainment,debit,431.05,485524.67,348798849369,BookMyShow,success
+1009,2023-11-08,Food & Dining,debit,613.99,484910.68,325456236925,Zomato,success
+1010,2023-11-09,Peer-to-Peer,credit,4444.37,489355.05,328683759662,Refund Coordinator,success
+1011,2023-11-09,Bills & Utilities,debit,370.76,488984.29,346917620328,Tata Play DTH,success
+1012,2023-11-09,Entertainment,debit,119.0,488865.29,353826301337,Spotify Premium,success
+1013,2023-11-09,Peer-to-Peer,credit,1818.06,490683.35,395011375955,Cashback Partner,success
+1014,2023-11-09,Entertainment,debit,119.0,490564.35,351462692025,Spotify Premium,success
+1015,2023-11-09,Peer-to-Peer,credit,4513.01,495077.36,353351582685,Cashback Partner,success
+1016,2023-11-10,Peer-to-Peer,debit,1349.47,495077.36,338772817153,Self Transfer,pending
+1017,2023-11-10,Peer-to-Peer,debit,5898.31,489179.05,361386478796,Family Support,success
+1018,2023-11-11,Food & Dining,debit,374.4,488804.65,358002576308,Starbucks,success
+1019,2023-11-11,Peer-to-Peer,credit,2897.61,491702.26,366593862913,Refund Coordinator,success
+1020,2023-11-12,Peer-to-Peer,debit,7379.78,484322.48,372192420204,Family Support,success
+1021,2023-11-12,Shopping,debit,2490.67,481831.81,383378472126,Myntra,success
+1022,2023-11-12,Travel,debit,541.29,481290.52,383975817748,Ola Cabs,success
+1023,2023-11-12,Peer-to-Peer,credit,1583.05,482873.57,331798362178,Salary Account,success
+1024,2023-11-13,Peer-to-Peer,credit,855.43,483729.0,334824376939,Refund Coordinator,success
+1025,2023-11-13,Bills & Utilities,debit,631.54,483097.46,389439709330,Tata Play DTH,success
+1026,2023-11-14,Peer-to-Peer,credit,4237.07,487334.53,367541982726,Refund Coordinator,success
+1027,2023-11-15,Peer-to-Peer,debit,4849.18,482485.35,377432749879,Transfer to Friend,success
+1028,2023-11-15,Bills & Utilities,debit,332.79,482152.56,357978571029,Tata Play DTH,success
+1029,2023-11-15,Peer-to-Peer,debit,4478.84,477673.72,376654528362,Transfer to Friend,success
+1030,2023-11-15,Shopping,debit,2951.2,474722.52,388039459603,Myntra,success
+1031,2023-11-15,Peer-to-Peer,credit,2167.4,476889.92,388485783293,Refund Coordinator,success
+1032,2023-11-16,Peer-to-Peer,credit,36429.21,513319.13,350389152764,Transfer Received,success
+1033,2023-11-16,Travel,debit,587.84,512731.29,321722267496,Ola Cabs,success
+1034,2023-11-16,Entertainment,debit,389.16,512342.13,348372325794,BookMyShow,success
+1035,2023-11-16,Food & Dining,debit,238.51,512103.62,312483951496,KFC Cafe,success
+1036,2023-11-16,Shopping,debit,1034.75,511068.87,394891635960,Myntra,success
+1037,2023-11-16,Bills & Utilities,debit,231.12,511068.87,395016904009,Tata Play DTH,failed
+1038,2023-11-17,Peer-to-Peer,debit,350.44,510718.43,362770029211,Splitwise Settlement,success
+1039,2023-11-17,Food & Dining,debit,370.21,510348.22,361246093469,Swiggy,success
+1040,2023-11-17,Travel,debit,270.09,510078.13,327378876030,Uber India,success
+1041,2023-11-17,Entertainment,debit,1040.01,509038.12,326164283592,BookMyShow,success
+1042,2023-11-18,Peer-to-Peer,credit,4747.7,513785.82,330661748753,Refund Coordinator,success
+1043,2023-11-18,Entertainment,debit,650.36,513135.46,394186771212,BookMyShow,success
+1044,2023-11-18,Food & Dining,debit,169.58,512965.88,356090818200,KFC Cafe,success
+1045,2023-11-18,Travel,debit,698.35,512267.53,375610389594,Uber India,success
+1046,2023-11-19,Travel,debit,336.02,511931.51,355913008370,Uber India,success
+1047,2023-11-19,Travel,debit,254.03,511677.48,369426871315,Uber India,success
+1048,2023-11-19,Bills & Utilities,debit,455.4,511222.08,383659286152,Tata Play DTH,success
+1049,2023-11-19,Travel,debit,416.86,510805.22,388361440315,IRCTC Railways,success
+1050,2023-11-19,Peer-to-Peer,credit,1197.9,512003.12,395916302305,Transfer Received,success
+1051,2023-11-20,Peer-to-Peer,credit,2537.89,514541.01,365469721130,Transfer Received,success
+1052,2023-11-20,Entertainment,debit,204.28,514336.73,373160035583,Netflix India,success
+1053,2023-11-20,Peer-to-Peer,debit,9566.28,504770.45,320193561570,Family Support,success
+1054,2023-11-20,Peer-to-Peer,credit,257.23,505027.68,386796281074,Refund Coordinator,success
+1055,2023-11-21,Shopping,debit,1378.23,503649.45,338950963692,Flipkart,success
+1056,2023-11-21,Entertainment,debit,119.0,503530.45,363357343539,Spotify Premium,success
+1057,2023-11-21,Peer-to-Peer,debit,2863.6,500666.85,332516465037,Transfer to Friend,success
+1058,2023-11-21,Food & Dining,debit,268.44,500398.41,320455479798,Swiggy,success
+1059,2023-11-21,Entertainment,debit,539.74,499858.67,348231265079,Netflix India,success
+1060,2023-11-21,Peer-to-Peer,credit,1190.27,501048.94,343566311915,Transfer Received,success
+1061,2023-11-22,Peer-to-Peer,debit,8433.27,492615.67,311500127659,Self Transfer,success
+1062,2023-11-22,Food & Dining,debit,399.51,492216.16,381552714195,KFC Cafe,success
+1063,2023-11-22,Bills & Utilities,debit,156.8,492059.36,328089425968,Airtel Prepaid,success
+1064,2023-11-22,Travel,debit,2871.1,489188.26,379184021080,MakeMyTrip,success
+1065,2023-11-22,Entertainment,debit,119.0,489069.26,359848766481,Spotify Premium,success
+1066,2023-11-22,Food & Dining,debit,4200.0,505946.62,397770078613,Starbucks,success
+1067,2023-11-23,Peer-to-Peer,credit,4712.44,493781.7,333330187861,Transfer Received,success
+1068,2023-11-23,Travel,debit,5739.13,488042.57,381300612470,MakeMyTrip,success
+1069,2023-11-23,Bills & Utilities,debit,937.0,487105.57,397799304339,Airtel Prepaid,success
+1070,2023-11-24,Entertainment,debit,119.0,486986.57,368574192549,Spotify Premium,success
+1071,2023-11-25,Peer-to-Peer,debit,3141.14,483845.43,383134412016,Family Support,success
+1072,2023-11-25,Peer-to-Peer,credit,2688.53,486533.96,364432480223,Refund Coordinator,success
+1073,2023-11-25,Groceries,debit,963.81,486533.96,393067411681,Blinkit Grocery,failed
+1074,2023-11-25,Peer-to-Peer,credit,1936.14,488470.1,382224617986,Salary Account,success
+1075,2023-11-25,Peer-to-Peer,credit,3382.89,491852.99,312897931385,Cashback Partner,success
+1076,2023-11-25,Groceries,debit,475.93,491377.06,327322666594,Blinkit Grocery,success
+1077,2023-11-26,Travel,debit,603.24,490773.82,362108891167,Uber India,success
+1078,2023-11-26,Food & Dining,debit,226.56,490547.26,382635316122,KFC Cafe,success
+1079,2023-11-26,Peer-to-Peer,credit,3216.22,493763.48,382573589744,Refund Coordinator,success
+1080,2023-11-26,Travel,debit,1381.97,492381.51,393509185710,IRCTC Railways,success
+1081,2023-11-27,Travel,debit,572.99,491808.52,349308467299,Uber India,success
+1082,2023-11-27,Peer-to-Peer,debit,393.34,491415.18,384578428601,Splitwise Settlement,success
+1083,2023-11-27,Peer-to-Peer,credit,42037.46,533452.64,397698671147,Transfer Received,success
+1084,2023-11-27,Food & Dining,debit,385.58,533067.06,357764699083,Starbucks,success
+1085,2023-11-27,Peer-to-Peer,credit,3726.2,533067.06,382761585641,Refund Coordinator,failed
+1086,2023-11-28,Peer-to-Peer,debit,8965.98,524101.08,381422095082,Self Transfer,success
+1087,2023-11-28,Food & Dining,debit,126.76,523974.32,344784576309,Local Restaurant,success
+1088,2023-11-28,Peer-to-Peer,debit,6919.9,517054.42,316270030686,Self Transfer,success
+1089,2023-11-28,Peer-to-Peer,credit,2737.02,519791.44,355492977128,Refund Coordinator,success
+1090,2023-11-28,Bills & Utilities,debit,1227.6,518563.84,318783020319,Jio Fiber,success
+1091,2023-11-28,Peer-to-Peer,credit,1256.31,519820.15,327679902135,Cashback Partner,success
+1092,2023-11-29,Peer-to-Peer,debit,9386.27,510433.88,329403852425,Family Support,success
+1093,2023-11-29,Food & Dining,debit,381.26,510052.62,373707546020,Swiggy,success
+1094,2023-11-29,Peer-to-Peer,credit,1570.37,511622.99,360594779327,Transfer Received,success
+1095,2023-11-29,Entertainment,debit,119.0,511503.99,348096783624,Spotify Premium,success
+1096,2023-11-30,Peer-to-Peer,debit,794.2,510709.79,378252649953,Splitwise Settlement,success
+1097,2023-11-30,Travel,debit,699.87,510009.92,348495948766,Ola Cabs,success
+1098,2023-11-30,Bills & Utilities,debit,1047.51,508962.41,346618372057,Jio Fiber,success
+1099,2023-12-01,Bills & Utilities,debit,754.66,508207.75,375230140565,Airtel Prepaid,success
+1100,2023-12-01,Entertainment,debit,119.0,508088.75,393824396753,Spotify Premium,success
+1101,2023-12-01,Entertainment,debit,662.19,507426.56,379355125343,BookMyShow,success
+1102,2023-12-01,Peer-to-Peer,credit,3712.04,511138.6,322086175091,Cashback Partner,success
+1103,2023-12-02,Travel,debit,7555.23,503583.37,331781212913,MakeMyTrip,success
+1104,2023-12-02,Bills & Utilities,debit,1754.17,501829.2,362870735771,BESCOM Electricity,success
+1105,2023-12-03,Peer-to-Peer,credit,4433.76,506262.96,371268975509,Refund Coordinator,success
+1106,2023-12-03,Travel,debit,650.29,505612.67,311095148257,Ola Cabs,success
+1107,2023-12-03,Shopping,debit,1617.46,503995.21,364736210724,Myntra,success
+1108,2023-12-03,Food & Dining,debit,237.2,503758.01,375859026628,KFC Cafe,success
+1109,2023-12-03,Entertainment,debit,444.41,503313.6,356697810626,Netflix India,success
+1110,2023-12-03,Peer-to-Peer,credit,1448.43,504762.03,396910702470,Cashback Partner,success
+1111,2023-12-03,Travel,debit,168.74,504593.29,327459394719,Ola Cabs,success
+1112,2023-12-04,Peer-to-Peer,debit,7346.68,497246.61,343921526090,Family Support,success
+1113,2023-12-04,Travel,debit,1722.59,497246.61,391875097797,IRCTC Railways,failed
+1114,2023-12-04,Shopping,debit,1469.61,495777.0,375684947799,Flipkart,success
+1115,2023-12-04,Peer-to-Peer,credit,1729.65,497506.65,381343142518,Cashback Partner,success
+1116,2023-12-04,Peer-to-Peer,credit,1382.17,498888.82,356946146832,Salary Account,success
+1117,2023-12-04,Groceries,debit,1198.55,497690.27,326801450041,BigBasket,success
+1118,2023-12-05,Peer-to-Peer,debit,1834.38,495855.89,391292813695,Self Transfer,success
+1119,2023-12-06,Peer-to-Peer,credit,4431.2,500287.09,389764361021,Refund Coordinator,success
+1120,2023-12-06,Peer-to-Peer,credit,4029.63,504316.72,372885930544,Refund Coordinator,success
+1121,2023-12-06,Peer-to-Peer,credit,883.88,505200.6,380834664508,Cashback Partner,success
+1122,2023-12-07,Peer-to-Peer,credit,3473.41,508674.01,385984479502,Cashback Partner,success
+1123,2023-12-08,Peer-to-Peer,credit,346.31,509020.32,386076221498,Refund Coordinator,success
+1124,2023-12-08,Shopping,debit,5158.86,503861.46,362212161498,Amazon India,success
+1125,2023-12-08,Groceries,debit,452.72,503408.74,343361409894,BigBasket,success
+1126,2023-12-08,Peer-to-Peer,credit,3232.32,506641.06,354850276198,Transfer Received,success
+1127,2023-12-08,Entertainment,debit,119.0,506522.06,322375822287,Spotify Premium,success
+1128,2023-12-09,Peer-to-Peer,credit,3532.97,510055.03,374608981009,Transfer Received,success
+1129,2023-12-09,Peer-to-Peer,debit,1468.45,508586.58,397755497152,Transfer to Friend,success
+1130,2023-12-10,Shopping,debit,1097.36,507489.22,390353822610,Local Apparel Store,success
+1131,2023-12-10,Travel,debit,573.99,506915.23,328093891899,Ola Cabs,success
+1132,2023-12-10,Entertainment,debit,603.14,506312.09,380088554639,Netflix India,success
+1133,2023-12-11,Peer-to-Peer,debit,1102.89,505209.2,356665250228,Transfer to Friend,success
+1134,2023-12-11,Travel,debit,396.59,504812.61,311902629436,Ola Cabs,success
+1135,2023-12-11,Peer-to-Peer,credit,3464.7,508277.31,379956512847,Cashback Partner,success
+1136,2023-12-11,Peer-to-Peer,credit,817.6,509094.91,383812659529,Salary Account,success
+1137,2023-12-11,Shopping,debit,2932.36,509094.91,388390784872,Local Apparel Store,failed
+1138,2023-12-11,Peer-to-Peer,credit,3366.27,509094.91,322201745089,Salary Account,failed
+1139,2023-12-11,Travel,debit,417.62,508677.29,320088707332,Ola Cabs,success
+1140,2023-12-12,Peer-to-Peer,credit,967.93,509645.22,369642920177,Cashback Partner,success
+1141,2023-12-12,Food & Dining,debit,391.3,509253.92,359544808222,Starbucks,success
+1142,2023-12-12,Shopping,debit,2882.98,506370.94,366995461765,Myntra,success
+1143,2023-12-12,Bills & Utilities,debit,518.05,505852.89,389758296419,Tata Play DTH,success
+1144,2023-12-12,Entertainment,debit,119.0,505852.89,312290395513,Spotify Premium,failed
+1145,2023-12-13,Shopping,debit,2130.07,503722.82,387059047279,Flipkart,success
+1146,2023-12-13,Peer-to-Peer,credit,414.87,504137.69,313618871570,Salary Account,success
+1147,2023-12-14,Groceries,debit,422.53,503715.16,335893788420,Blinkit Grocery,success
+1148,2023-12-14,Groceries,debit,389.26,503715.16,362950752757,Zepto Instant,failed
+1149,2023-12-15,Peer-to-Peer,debit,7822.28,495892.88,334276599781,Self Transfer,success
+1150,2023-12-15,Entertainment,debit,119.0,495773.88,350656406150,Spotify Premium,success
+1151,2023-12-16,Groceries,debit,2716.85,493057.03,373389480613,BigBasket,success
+1152,2023-12-16,Shopping,debit,540.45,492516.58,341027100600,Myntra,success
+1153,2023-12-16,Entertainment,debit,245.44,492271.14,343938710070,Netflix India,success
+1154,2023-12-16,Peer-to-Peer,debit,281.48,492271.14,333634336886,Splitwise Settlement,failed
+1155,2023-12-16,Groceries,debit,293.95,491977.19,329858960564,Zepto Instant,success
+1156,2023-12-16,Peer-to-Peer,credit,615.64,492592.83,342446003638,Cashback Partner,success
+1157,2023-12-17,Bills & Utilities,debit,933.29,491659.54,322993641520,Jio Fiber,success
+1158,2023-12-17,Food & Dining,debit,370.13,491289.41,328773151384,KFC Cafe,success
+1159,2023-12-17,Entertainment,debit,339.19,491289.41,377428540720,BookMyShow,failed
+1160,2023-12-17,Bills & Utilities,debit,3401.42,487887.99,351430462196,BESCOM Electricity,success
+1161,2023-12-18,Peer-to-Peer,credit,1720.81,489608.8,338046617258,Salary Account,success
+1162,2023-12-18,Peer-to-Peer,credit,1442.14,491050.94,344589181001,Salary Account,success
+1163,2023-12-18,Bills & Utilities,debit,863.53,490187.41,331759326384,BESCOM Electricity,success
+1164,2023-12-18,Groceries,debit,699.22,489488.19,378747990294,Blinkit Grocery,success
+1165,2023-12-18,Shopping,debit,833.32,488654.87,358092584586,Local Apparel Store,success
+1166,2023-12-19,Travel,debit,679.12,487975.75,326136160744,Ola Cabs,success
+1167,2023-12-19,Peer-to-Peer,credit,953.01,487975.75,395010734033,Transfer Received,pending
+1168,2023-12-19,Peer-to-Peer,credit,4145.38,492121.13,357428237331,Salary Account,success
+1169,2023-12-19,Food & Dining,debit,366.2,491754.93,386743184977,Zomato,success
+1170,2023-12-20,Shopping,debit,2723.92,489031.01,353207324978,Local Apparel Store,success
+1171,2023-12-21,Peer-to-Peer,debit,957.56,488073.45,313501460433,Self Transfer,success
+1172,2023-12-21,Food & Dining,debit,238.91,487834.54,367025638161,Local Restaurant,success
+1173,2023-12-21,Peer-to-Peer,debit,3880.4,483954.14,388040003496,Family Support,success
+1174,2023-12-22,Bills & Utilities,debit,553.49,483400.65,399547484997,Tata Play DTH,success
+1175,2023-12-22,Groceries,debit,469.2,482931.45,381664929588,Blinkit Grocery,success
+1176,2023-12-22,Travel,debit,437.6,482931.45,339795052349,Ola Cabs,failed
+1177,2023-12-23,Peer-to-Peer,credit,1815.43,484746.88,384619981934,Cashback Partner,success
+1178,2023-12-23,Entertainment,debit,200.64,484546.24,349189705072,Netflix India,success
+1179,2023-12-23,Groceries,debit,1052.78,483493.46,383869722192,Blinkit Grocery,success
+1180,2023-12-24,Entertainment,debit,119.0,483374.46,379756528137,Spotify Premium,success
+1181,2023-12-24,Travel,debit,9196.62,474177.84,386819099259,MakeMyTrip,success
+1182,2023-12-24,Peer-to-Peer,credit,1662.92,475840.76,366631862831,Refund Coordinator,success
+1183,2023-12-24,Bills & Utilities,debit,1197.36,474643.4,352493450477,Jio Fiber,success
+1184,2023-12-25,Bills & Utilities,debit,466.22,474177.18,328456423743,Tata Play DTH,success
+1185,2023-12-25,Bills & Utilities,debit,248.69,473928.49,364355686025,Tata Play DTH,success
+1186,2023-12-25,Peer-to-Peer,credit,973.92,474902.41,373518872083,Cashback Partner,success
+1187,2023-12-26,Bills & Utilities,debit,2296.26,472606.15,319753076855,BESCOM Electricity,success
+1188,2023-12-26,Bills & Utilities,debit,627.38,472606.15,341867929370,Airtel Prepaid,failed
+1189,2023-12-26,Peer-to-Peer,credit,805.75,473411.9,386343742472,Transfer Received,success
+1190,2023-12-26,Peer-to-Peer,credit,41747.56,515159.46,355195930048,Refund Coordinator,success
+1191,2023-12-26,Peer-to-Peer,credit,822.09,515159.46,389446479743,Cashback Partner,failed
+1192,2023-12-27,Peer-to-Peer,credit,1596.27,516755.73,393404048609,Refund Coordinator,success
+1193,2023-12-28,Travel,debit,12216.85,504538.88,397394623050,MakeMyTrip,success
+1194,2023-12-28,Peer-to-Peer,credit,4416.43,508955.31,392778120000,Salary Account,success
+1195,2023-12-28,Peer-to-Peer,credit,1419.17,510374.48,315748216263,Transfer Received,success
+1196,2023-12-28,Groceries,debit,366.29,510008.19,373918644277,Zepto Instant,success
+1197,2023-12-29,Peer-to-Peer,credit,748.94,510757.13,337861580601,Transfer Received,success
+1198,2023-12-29,Shopping,debit,699.71,510057.42,340022569253,Myntra,success
+1199,2023-12-29,Peer-to-Peer,credit,3069.65,513127.07,386483118746,Cashback Partner,success
+1200,2023-12-29,Peer-to-Peer,debit,2892.13,510234.94,376880467999,Transfer to Friend,success
+1201,2023-12-29,Bills & Utilities,debit,3087.24,507147.7,310191658117,BESCOM Electricity,success
+1202,2023-12-30,Peer-to-Peer,credit,3933.33,511081.03,348791995857,Transfer Received,success
+1203,2023-12-31,Travel,debit,389.42,510691.61,359750127946,IRCTC Railways,success
+1204,2023-12-31,Peer-to-Peer,credit,3255.01,513946.62,378155392532,Salary Account,success
